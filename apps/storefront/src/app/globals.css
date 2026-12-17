@@ -1,0 +1,241 @@
+@layer theme, base, legacy, components, utilities;
+
+@import "tailwindcss";
+@source "../../../../packages/ui/src";
+@source "../../../../packages/ui/dist";
+@source "../user-ui";
+
+@import "../user-ui/css/styles.css" layer(legacy);
+@import "../user-ui/css/bootstrap-layout.css" layer(legacy);
+@import "../user-ui/tailwind.css" layer(legacy);
+@import "../user-ui/css/responsive-fixes.css" layer(legacy);
+
+@theme {
+  --color-elite-red: #d32323;
+  --color-elite-dark: #0d263a;
+  --color-elite-navy: #0d263a;
+  --color-elite-navyLight: #174260;
+  --color-elite-gold: #ffb703;
+}
+
+/* Category 360-degree hover rotate & crisp product image hover zoom */
+.explore-card img,
+.category-card img,
+.cat-card img {
+  transition: transform 0.7s ease-in-out;
+}
+.explore-card:hover img,
+.category-card:hover img,
+.cat-card:hover img {
+  transform: rotate(360deg) scale(1.06);
+}
+
+.product-card img,
+.shop-product-card img,
+.bestseller-card img,
+.showcase-card img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+.product-card:hover img,
+.shop-product-card:hover img,
+.bestseller-card:hover img,
+.showcase-card:hover img {
+  transform: scale(1.12);
+  filter: brightness(1.05) contrast(1.04);
+}
+
+/* ============================================================================
+   UNLAYERED FONT AWESOME ICON CENTERING (beats Font Awesome CDN inline-block)
+   ============================================================================ */
+.footer-contact-list li {
+  display: grid !important;
+  grid-template-columns: 2.15rem minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: 0.75rem !important;
+}
+
+.footer-contact-list i {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 2.15rem !important;
+  height: 2.15rem !important;
+  border-radius: 9px !important;
+  background: #fff2f3 !important;
+  color: #d32323 !important;
+  font-size: 0.9rem !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+  margin-top: 2px;
+}
+
+.footer-wrapper .links-list:not(.footer-contact-list) a {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.55rem !important;
+}
+
+.footer-wrapper .links-list:not(.footer-contact-list) a i {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 1rem;
+  font-size: 0.82rem;
+  color: #d32323 !important;
+  line-height: 1 !important;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-wrapper .links-list:not(.footer-contact-list) a:hover i {
+  color: #ffffff !important;
+  transform: translateX(2px);
+}
+
+.footer-socials a,
+.trust-icon,
+.trust-icon-wrap,
+.why-benefit-icon,
+.service-icon,
+.pill-add-btn,
+.product-carousel-arrow,
+.arrow-circle-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.footer-socials a i,
+.trust-icon i,
+.trust-icon-wrap i,
+.why-benefit-icon i,
+.service-icon i,
+.pill-add-btn i,
+.product-carousel-arrow i,
+.arrow-circle-btn i,
+.app-store-badge i {
+  line-height: 1 !important;
+}
+
+/* ========================================================
+   FOODTECH PRELOADER KEYFRAMES
+   ======================================================== */
+@keyframes foodtech-orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes foodtech-orbit-reverse {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes foodtech-float {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-5px) scale(1.02); }
+}
+
+@keyframes foodtech-steam {
+  0% { transform: translateY(4px) scaleY(0.7); opacity: 0; }
+  50% { transform: translateY(-5px) scaleY(1.1); opacity: 0.9; }
+  100% { transform: translateY(-14px) scaleY(0.8); opacity: 0; }
+}
+
+@keyframes foodtech-halo {
+  0%, 100% { transform: scale(0.96); opacity: 0.45; }
+  50% { transform: scale(1.08); opacity: 0.9; }
+}
+
+@keyframes foodtech-progress {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+.foodtech-orbit-ring {
+  animation: foodtech-orbit 5.5s linear infinite;
+}
+
+.foodtech-orbit-counter {
+  animation: foodtech-orbit-reverse 5.5s linear infinite;
+}
+
+.foodtech-float {
+  animation: foodtech-float 2.6s ease-in-out infinite;
+}
+
+.foodtech-steam {
+  animation: foodtech-steam 1.8s ease-in-out infinite;
+}
+
+.foodtech-halo {
+  animation: foodtech-halo 2.4s ease-in-out infinite;
+}
+
+.foodtech-progress-bar {
+  animation: foodtech-progress 1.45s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* ========================================================
+   60FPS SMOOTH SCROLLING & RENDERING PERFORMANCE
+   ======================================================== */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeSpeed;
+}
+
+/* Defer paint work on below-the-fold sections for silky mobile & desktop scrolling */
+.promo-grid-section,
+.from-menu-section,
+.why-section,
+.app-promo-section,
+#explore-membership,
+.footer-wrapper {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 520px;
+}
+
+/* Smooth GPU-composited hover transitions on images & cards */
+.promo-card,
+.best-card,
+.today-card,
+.hero-food-img {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Sleek Smart Scrollbar for Mega-Menu & Drawers */
+.elite-smart-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(211, 35, 35, 0.35) transparent;
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+.elite-smart-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.elite-smart-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.elite-smart-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 21, 24, 0.2);
+  border-radius: 9999px;
+}
+.elite-smart-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(211, 35, 35, 0.55);
+}

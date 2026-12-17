@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source "../../../../packages/ui/src";
+@source "../../../../packages/ui/dist";
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F6F7F9;
+  color: #141518;
+}

@@ -1,0 +1,63 @@
+module.exports = {
+  apps: [
+    {
+      name: 'elite-api',
+      cwd: './apps/api',
+      script: 'dist/server.js',
+      instances: 1,
+      exec_mode: 'fork',
+      autorestart: true,
+      max_memory_restart: '900M',
+      env: {
+        NODE_ENV: 'production',
+        PORT: 5000,
+      },
+    },
+    {
+      name: 'elite-storefront',
+      cwd: './apps/storefront',
+      script: 'node_modules/next/dist/bin/next',
+      args: 'start -p 3000 -H 127.0.0.1',
+      instances: 1,
+      exec_mode: 'fork',
+      autorestart: true,
+      max_memory_restart: '900M',
+      env: {
+        NODE_ENV: 'production',
+        PORT: 3000,
+        API_INTERNAL_URL: 'http://127.0.0.1:5000',
+        NEXT_PUBLIC_SITE_URL: 'https://elitenonveg.com',
+      },
+    },
+    {
+      name: 'elite-admin',
+      cwd: './apps/admin',
+      script: 'node_modules/next/dist/bin/next',
+      args: 'start -p 3001 -H 127.0.0.1',
+      instances: 1,
+      exec_mode: 'fork',
+      autorestart: true,
+      max_memory_restart: '800M',
+      env: {
+        NODE_ENV: 'production',
+        PORT: 3001,
+        API_INTERNAL_URL: 'http://127.0.0.1:5000',
+      },
+    },
+    {
+      name: 'elite-rider',
+      cwd: './apps/rider-app',
+      script: 'node_modules/next/dist/bin/next',
+      args: 'start -p 3002 -H 127.0.0.1',
+      instances: 1,
+      exec_mode: 'fork',
+      autorestart: true,
+      max_memory_restart: '600M',
+      env: {
+        NODE_ENV: 'production',
+        PORT: 3002,
+        API_INTERNAL_URL: 'http://127.0.0.1:5000',
+      },
+    },
+  ],
+};

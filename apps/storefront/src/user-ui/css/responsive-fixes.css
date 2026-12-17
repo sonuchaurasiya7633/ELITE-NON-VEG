@@ -1,0 +1,571 @@
+/* ============================================================================
+   ELITE NONVEG STOREFRONT — EXACT DESKTOP LAYOUT PARITY & FULL RESPONSIVENESS
+   Runs inside @layer legacy AFTER styles.css so it keeps 100% of the reference
+   desktop design while making every section crisp and overflow-free on desktop,
+   tablet, and mobile viewports.
+   ============================================================================ */
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+/* Keep React SiteHeader logo crisp and unclipped across all viewports */
+header img[alt="Elite Nonveg"] {
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ============================================================================
+   HERO SECTION — EXACT REFERENCE DESIGN PARITY (Desktop + Tablet + Mobile)
+   ============================================================================ */
+.hero-section {
+  margin-top: 0;
+  padding: 2.75rem 0 3.5rem;
+}
+
+.hero-container > .hero-left,
+.hero-container > .hero-right {
+  grid-column: auto !important;
+  width: auto;
+  max-width: none;
+  min-width: 0;
+}
+
+.hero-buttons .btn.btn-red.uiverse-btn {
+  background: var(--primary-red, #d32323);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.9rem 2rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: 0 10px 22px rgba(211, 35, 35, 0.34);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.hero-buttons .btn.btn-red.uiverse-btn:hover {
+  background: #b71c1c;
+  color: #ffffff;
+}
+
+/* Keep the 6 hero category tiles crisp & uniform */
+.hero-vector-viewport {
+  width: 468px;
+  max-width: 100%;
+}
+
+.hero-vector-pills .vector-icon-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: 10px;
+  background: #ffeaed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-vector-pills .vector-pill-card:hover .vector-icon-circle::after,
+.hero-vector-pills .vector-pill-card:hover .category-icon-image,
+.hero-vector-pills .vector-pill-card:hover .vector-food-svg {
+  transform: scale(1.06);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Fluid bounds so no section ever causes horizontal scroll */
+.hero-container,
+.categories-section,
+.from-menu-section,
+.promo-grid-section,
+.today-menu-section,
+.best-selling-section,
+.trust-container,
+.why-choose-container,
+.why-business-layout,
+.why-section-heading,
+.order-guide,
+.quality-services-section,
+.testi-header,
+.testimonials-slider,
+.delivery-section,
+.delivery-coverage-panel,
+.delivery-partner-panel,
+.app-download-section,
+.app-download-banner,
+.booking-section,
+.seller-showcase-content,
+.footer-main {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Laptop / Compact Desktop (901px – 1200px) */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+    padding-inline: 2rem;
+  }
+
+  .hero-title {
+    margin-bottom: 2.25rem;
+  }
+
+  .hero-buttons {
+    margin-bottom: 3rem;
+  }
+
+  .hero-red-backdrop.hero-composite {
+    height: 410px;
+  }
+}
+
+/* Responsive Tablet & Mobile (<= 900px) */
+@media (max-width: 900px) {
+  .hero-section {
+    margin-top: 0;
+    padding: 1.75rem 1rem 2.75rem;
+    min-height: auto;
+    overflow: hidden;
+  }
+
+  .hero-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    padding-inline: 0.5rem;
+    min-height: auto;
+  }
+
+  .hero-left {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-title {
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.85rem, 6.2vw, 2.5rem);
+  }
+
+  .hero-title-caption {
+    font-size: clamp(1.25rem, 4.8vw, 1.65rem);
+    margin-bottom: 0.75em;
+  }
+
+  .hero-title-highlight {
+    font-size: clamp(1.25rem, 5.2vw, 1.85rem);
+    white-space: normal;
+  }
+
+  .hero-desc {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero-vector-viewport {
+    width: 100%;
+    max-width: 440px;
+    margin: 0.25rem auto 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .hero-vector-viewport::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero-vector-pills {
+    width: max-content;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    padding-inline: 4px;
+  }
+
+  .hero-right {
+    width: 100%;
+    max-width: 420px;
+    min-height: 310px;
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  .hero-red-backdrop,
+  .hero-red-backdrop.hero-composite {
+    width: 100%;
+    max-width: 390px;
+    height: auto;
+    aspect-ratio: 1.12 / 1;
+    min-height: 290px;
+    position: relative;
+    right: auto;
+    top: auto;
+    transform: none;
+  }
+
+  .hero-right .hero-discount-stamp,
+  .hero-art-card {
+    font-size: 0.72rem;
+    padding: 7px 11px;
+    border-radius: 10px;
+  }
+
+  .hero-right .hero-discount-stamp {
+    left: 2%;
+    top: 10%;
+  }
+
+  .hero-art-delivery {
+    right: 0;
+    top: 20%;
+  }
+
+  .hero-art-fresh {
+    bottom: 4%;
+    right: 6%;
+  }
+
+  .why-choose-row,
+  .why-business-layout,
+  .delivery-coverage-actions,
+  .delivery-partner-panel,
+  .app-download-banner,
+  .footer-main {
+    width: 100%;
+    flex-direction: column;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .delivery-partner-panel,
+  .app-download-banner {
+    display: flex;
+    text-align: center;
+    align-items: center;
+  }
+
+  .order-guide-steps {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .partner-scooter-img,
+  .app-phone-preview,
+  .delivery-coverage-map,
+  .footer-brand-col {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-inline: auto;
+  }
+
+  .app-store-badges {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile Phones (<= 640px) */
+@media (max-width: 640px) {
+  .categories-section,
+  .from-menu-section,
+  .promo-grid-section,
+  .today-menu-section,
+  .best-selling-section,
+  .seller-showcase,
+  .why-choose-section,
+  .order-guide,
+  .delivery-coverage-panel,
+  .delivery-partner-panel,
+  .testimonials-section,
+  .app-download-section {
+    padding-left: 14px;
+    padding-right: 14px;
+    overflow-x: clip;
+  }
+
+  .cat-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+  }
+
+  .category-circles-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .promo-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .promo-wide {
+    grid-column: auto;
+  }
+
+  .trust-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .footer-links-row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .newsletter-form .newsletter-btn {
+    width: 100%;
+    border-radius: 10px !important;
+    padding-block: 0.75rem;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+
+  .cart-drawer {
+    width: 100vw;
+    max-width: 100vw;
+  }
+
+  .modal-checkout-box,
+  .modal-wide-box,
+  .modal-sm-box,
+  .modal-md-box {
+    width: calc(100vw - 20px);
+    max-width: calc(100vw - 20px);
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+}
+
+/* Extra-small phones (<= 400px) */
+@media (max-width: 400px) {
+  .category-circles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trust-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-vector-pills .vector-icon-circle {
+    width: 58px;
+    height: 58px;
+  }
+
+  .vector-pill-card {
+    width: 62px;
+  }
+}
+
+/* ============================================================================
+   BEST SELLING SECTION — CRISP 3x2 PILL CARDS (Desktop, Tablet & Mobile)
+   ============================================================================ */
+.best-selling-section {
+  background: linear-gradient(180deg, #f8f9fb 0%, #f3f4f7 100%);
+  border-radius: 24px;
+  padding: 2.5rem clamp(1rem, 3.5vw, 2.5rem) 3rem;
+}
+
+.best-selling-grid .best-pill-card {
+  border-radius: 18px;
+  border: 1px solid #eceef2;
+  box-shadow: 0 8px 24px rgba(20, 21, 24, 0.06);
+  padding: 1rem 1.05rem;
+  min-height: 158px;
+}
+
+.best-selling-grid .pill-thumb {
+  border: 3px solid #fff;
+  box-shadow: 0 6px 16px rgba(20, 21, 24, 0.12);
+}
+
+.best-selling-grid .pill-add-btn {
+  background: #d32323;
+  border-radius: 14px 0 18px 0;
+  width: 46px;
+  height: 46px;
+  font-size: 1rem;
+  box-shadow: 0 6px 14px rgba(211, 35, 35, 0.25);
+}
+
+@media (max-width: 640px) {
+  .best-selling-section {
+    border-radius: 0;
+    padding: 1.75rem 14px 2.25rem;
+  }
+
+  .best-selling-grid .best-pill-card {
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 0.85rem;
+    padding: 0.85rem;
+    min-height: 132px;
+  }
+
+  .best-selling-grid .pill-title {
+    font-size: 0.96rem;
+  }
+
+  .best-selling-grid .pill-sub {
+    font-size: 0.76rem;
+    -webkit-line-clamp: 2;
+  }
+
+  .best-selling-grid .pill-add-btn {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ============================================================================
+   PREMIUM USER-FRIENDLY VISUAL POLISH (Desktop & Mobile)
+   ============================================================================ */
+.app-store-badge {
+  cursor: pointer;
+}
+
+.app-store-badge:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.promo-card {
+  border-radius: 22px;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+
+.promo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(20, 21, 24, 0.14);
+}
+
+.trust-col {
+  border-radius: 20px;
+  padding: 1.35rem 1rem;
+  background: #ffffff;
+  border: 1px solid #f0e6e7;
+  box-shadow: 0 6px 20px rgba(20, 21, 24, 0.05);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.trust-col:hover {
+  transform: translateY(-4px);
+  border-color: rgba(211, 35, 35, 0.28);
+  box-shadow: 0 14px 30px rgba(211, 35, 35, 0.1);
+}
+
+.testi-card {
+  border-radius: 20px;
+  border: 1px solid #eceef2;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.testi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(20, 21, 24, 0.09);
+}
+
+.delivery-time-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 9999px;
+  background: #fff1f1;
+  border: 1px solid rgba(211, 35, 35, 0.2);
+  color: #0d263a;
+  font-size: 0.82rem;
+}
+
+.delivery-time-pill i {
+  color: #d32323;
+}
+
+/* Prevent desktop floating AI Help / WhatsApp buttons from overlapping footer social icons */
+@media (min-width: 769px) {
+  .footer-bottom-bar {
+    padding-right: 15rem;
+    padding-bottom: 0.75rem;
+  }
+}
+
+/* Smooth Mobile Filter Strip & Touch Snap Carousels */
+@media (max-width: 768px) {
+  .footer-bottom-bar {
+    padding-bottom: 2rem;
+  }
+  .from-menu-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+    gap: 0.5rem;
+  }
+
+  .from-menu-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .from-menu-tabs > * {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .testimonials-slider,
+  .seller-showcase-grid {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .testimonials-slider > *,
+  .seller-showcase-grid > * {
+    scroll-snap-align: start;
+  }
+
+  .btn,
+  .btn-red,
+  .delivery-coverage-button,
+  .btn-partner-join {
+    min-height: 44px;
+  }
+}
+
+/* Testimonials from the admin panel have no photo: show the first letter of the name */
+.testi-initial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #0d263a;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 900;
+}

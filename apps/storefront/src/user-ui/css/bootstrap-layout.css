@@ -1,0 +1,33 @@
+/* Bootstrap grid integration layer — preserves styles.css CSS Grid layouts */
+.container,
+.container-fluid {
+  width: 100%;
+  margin-inline: auto;
+}
+
+.row:not(.hero-container):not(.product):not(#fromMenuGrid) {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.row.g-3 {
+  gap: 1rem;
+}
+
+.col-12 {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .row:not(.hero-container):not(.product):not(#fromMenuGrid) > .col-md-6 {
+    width: 50%;
+  }
+}
+
+.hero-container > .hero-left,
+.hero-container > .hero-right { width: auto; max-width: none; min-width: 0; }
+.product.row { display: grid; margin-inline: auto; }
+.product.row > .gallery,
+.product.row > .details { width: auto; max-width: none; min-width: 0; padding: 0; }
+#fromMenuGrid.row { display: grid; width: 100%; margin: 0; }
+#fromMenuGrid.row > * { width: auto; max-width: none; padding: 0; }

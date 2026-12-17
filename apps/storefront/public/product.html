@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elite Nonveg</title>
+<meta name="robots" content="noindex">
+<script>
+// Old product links (product.html?id=p1) open the current product page.
+var id = new URLSearchParams(location.search).get("id");
+location.replace(id ? "/product/" + encodeURIComponent(id) : "/shop");
+</script>
+</head>
+<body><a href="/shop">See all products</a></body>
+</html>

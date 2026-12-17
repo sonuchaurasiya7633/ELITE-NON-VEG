@@ -1,0 +1,27 @@
+{
+  "name": "elite-nonveg-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Elite Nonveg — Next.js App Router + Express Full-Stack E-Commerce, Smart Operations & PWA Ecosystem",
+  "packageManager": "pnpm@9.15.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --parallel --filter \"@elite/*\" dev",
+    "dev:api": "pnpm --filter @elite/api dev",
+    "dev:storefront": "pnpm --filter @elite/storefront dev",
+    "dev:admin": "pnpm --filter @elite/admin dev",
+    "dev:rider": "pnpm --filter @elite/rider-app dev",
+    "build": "pnpm --filter @elite/types build && pnpm --filter @elite/constants build && pnpm --filter @elite/validation build && pnpm --filter @elite/api-client build && pnpm --filter @elite/ui build && pnpm --filter @elite/api build && pnpm --filter @elite/storefront build && pnpm --filter @elite/admin build && pnpm --filter @elite/rider-app build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @elite/api test",
+    "seed": "pnpm --filter @elite/api seed",
+    "seed:reset": "pnpm --filter @elite/api seed:reset",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

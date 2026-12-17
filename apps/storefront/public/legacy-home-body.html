@@ -1,0 +1,2002 @@
+
+
+  <!-- ========================================================
+       TOP NAVIGATION BAR (Exact Match to Screenshot Header)
+       ======================================================== -->
+  <header class="header-nav is-scrolled" id="mainHeader">
+    <div class="nav-container container-fluid">
+
+      <!-- Navigation Toggle -->
+      <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Brand Logo & Top-Left Delivery Location -->
+      <div class="header-brand-loc">
+        <a href="#" class="brand-logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
+          <img src="/assets/images/elite-logo.png" alt="Elite Non-Veg" class="brand-logo-image">
+        </a>
+        <button type="button" class="header-loc-pill" id="headerLocationBtn" onclick="openLocationModal()" title="Set Hyderabad Delivery PIN" aria-label="Delivery Location">
+          <i class="fa-solid fa-location-dot header-loc-pin" aria-hidden="true"></i>
+          <span class="header-loc-text-wrap">
+            <span class="header-loc-label" id="headerLocSub">Hyderabad PIN</span>
+            <span class="header-loc-name" id="headerLocText">Set Location</span>
+          </span>
+          <i class="fa-solid fa-chevron-down header-loc-caret" aria-hidden="true"></i>
+        </button>
+      </div>
+
+
+      <!-- Main navigation -->
+      <nav class="nav-links" id="navLinks" aria-label="Main menu" style="display:flex; align-items:center; gap:24px;">
+        <a href="/#hero" class="nav-item">Home</a>
+        <a href="/about" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/about');" class="nav-item">About</a>
+        <div class="nav-dropdown" id="fishNavDropdown">
+          <button class="nav-item nav-dropdown-toggle" type="button" aria-expanded="false" onclick="toggleFishDropdown(event)">Shop <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="nav-dropdown-menu" aria-label="Shop categories">
+            <a href="/?category=chicken" onclick="navigateHeaderCategory('chicken', event)">Chicken</a>
+<a href="/?category=mutton" onclick="navigateHeaderCategory('mutton', event)">Mutton</a>
+<details class="shop-branch">
+  <summary>Fish</summary><div class="shop-flyout">
+  <details class="shop-branch" name="fish-water-type">
+    <summary>Freshwater</summary><div class="shop-flyout">
+    <a href="/?category=freshwater" onclick="navigateHeaderCategory('freshwater', event)">Freshwater Fish</a>
+    <a href="/?category=prawns" onclick="navigateHeaderCategory('prawns', event)">Prawns</a>
+    <a href="/?category=crabs" onclick="navigateHeaderCategory('crabs', event)">Crabs</a>
+  </div></details>
+  <details class="shop-branch" name="fish-water-type">
+    <summary>Sea Foods</summary><div class="shop-flyout">
+    <a href="/?category=seafood" onclick="navigateHeaderCategory('seafood', event)">All Sea Foods</a>
+    <a href="/?category=prawns" onclick="navigateHeaderCategory('prawns', event)">Prawns</a>
+    <a href="/?category=crabs" onclick="navigateHeaderCategory('crabs', event)">Crabs</a>
+  </div></details>
+</div></details>
+<a href="/?category=starters" onclick="navigateHeaderCategory('starters', event)">Ready to Cook</a>
+<a href="/?category=pickles" onclick="navigateHeaderCategory('pickles', event)">Pickles</a>
+<a href="/?category=eggs" onclick="navigateHeaderCategory('eggs', event)">Eggs</a>
+<a href="/?category=combos" onclick="navigateHeaderCategory('combos', event)">Combos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" style="position:relative; display:inline-flex; align-items:center;" onmouseenter="this.querySelector('.contact-menu-panel').style.display='flex'" onmouseleave="this.querySelector('.contact-menu-panel').style.display='none'">
+          <button type="button" class="nav-item nav-dropdown-toggle" aria-expanded="false" onclick="const p=this.nextElementSibling; p.style.display = p.style.display==='flex' ? 'none' : 'flex';">Contact <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="contact-menu-panel" style="display:none; flex-direction:column; position:absolute; top:100%; left:0; margin-top:6px; width:208px; background:#ffffff; color:#292524; border-radius:16px; box-shadow:0 20px 25px -5px rgba(0,0,0,0.15), 0 8px 10px -6px rgba(0,0,0,0.1); border:1px solid #e7e5e4; padding:8px; z-index:1000;">
+            <a href="/contact" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/contact');" style="display:block; width:100%; text-align:left; padding:8px 12px; border-radius:12px; font-size:12px; font-weight:700; color:#292524; text-decoration:none;" onmouseover="this.style.background='#fff1f2'; this.style.color='#a50034';" onmouseout="this.style.background='transparent'; this.style.color='#292524';">Contact Us</a>
+            <a href="/bulk-orders" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/bulk-orders');" style="display:block; width:100%; text-align:left; padding:8px 12px; border-radius:12px; font-size:12px; font-weight:700; color:#292524; text-decoration:none;" onmouseover="this.style.background='#fff1f2'; this.style.color='#a50034';" onmouseout="this.style.background='transparent'; this.style.color='#292524';">Bulk Orders / B2B</a>
+            <a href="/faq" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/faq');" style="display:block; width:100%; text-align:left; padding:8px 12px; border-radius:12px; font-size:12px; font-weight:700; color:#292524; text-decoration:none;" onmouseover="this.style.background='#fff1f2'; this.style.color='#a50034';" onmouseout="this.style.background='transparent'; this.style.color='#292524';">FAQ</a>
+            <a href="/guides" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/guides');" style="display:block; width:100%; text-align:left; padding:8px 12px; border-radius:12px; font-size:12px; font-weight:700; color:#292524; text-decoration:none;" onmouseover="this.style.background='#fff1f2'; this.style.color='#a50034';" onmouseout="this.style.background='transparent'; this.style.color='#292524';">Blog</a>
+            <a href="/careers" onclick="event.preventDefault(); window.EliteWebsiteUI?.navigate?.('/careers');" style="display:block; width:100%; text-align:left; padding:8px 12px; border-radius:12px; font-size:12px; font-weight:700; color:#292524; text-decoration:none;" onmouseover="this.style.background='#fff1f2'; this.style.color='#a50034';" onmouseout="this.style.background='transparent'; this.style.color='#292524';">Careers</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-product-search" role="search">
+        <select id="headerSearchCategory" aria-label="Search within category" onchange="searchProductsFromHeader()">
+          <option value="all">All categories</option>
+          <option value="fish">Fish</option>
+          <option value="freshwater">Freshwater</option>
+          <option value="seafood">Sea Food</option>
+          <option value="prawns">Prawns</option>
+          <option value="crabs">Crabs</option>
+          <option value="chicken">Chicken</option>
+          <option value="mutton">Mutton</option>
+          <option value="starters">Ready to Cook</option>
+          <option value="pickles">Pickles</option>
+          <option value="eggs">Eggs</option>
+        </select>
+        <label class="header-product-search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="headerProductSearch" type="search" placeholder="Search products" aria-label="Search products" oninput="searchProductsFromHeader()">
+          <button type="button" class="header-search-tool-btn" onclick="window.EliteWebsiteUI?.openVoiceSearch?.()" title="Voice search" aria-label="Voice search">
+            <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="header-search-tool-btn" onclick="window.EliteWebsiteUI?.openVisualSearch?.()" title="Search by dish photo" aria-label="Image search">
+            <i class="fa-solid fa-camera" aria-hidden="true"></i>
+          </button>
+        </label>
+      </div>
+
+      <!-- Right Header Actions -->
+      <div class="nav-actions">
+        <!-- User Profile -->
+        <button class="nav-icon-btn" onclick="openUserModal()" title="My Account">
+          <i class="fa-regular fa-user"></i>
+        </button>
+
+        <!-- Wallet -->
+        <button class="nav-icon-btn" onclick="openWalletModal()" title="Wallet" aria-label="Wallet">
+          <i class="fa-solid fa-wallet"></i>
+        </button>
+
+        <!-- Cart Icon with Count Badge -->
+        <button class="nav-icon-btn cart-toggle" onclick="openCartDrawer()" title="View Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ========================================================
+       SECTION 1: HERO SECTION (Exact Match to Screenshot)
+       ======================================================== -->
+  <section class="hero-section" id="hero" data-cms-key="hero_banner">
+    <!-- Signature Illustrated Standing Cartoon Fisherman-Chef with Spinning Fishing Reel & Fresh Catch -->
+    <div class="hero-flow-ribbon" aria-hidden="true">
+      <svg class="hero-flow-ribbon-svg" viewBox="0 0 1440 636" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Sweeping Background Ribbon Accent Gradient -->
+          <linearGradient id="heroRibbonSatin" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0d263a" stop-opacity="0.96"/>
+            <stop offset="32%" stop-color="#c81620" stop-opacity="0.98"/>
+            <stop offset="72%" stop-color="#e32630" stop-opacity="0.98"/>
+            <stop offset="100%" stop-color="#0d263a" stop-opacity="0.94"/>
+          </linearGradient>
+          <linearGradient id="heroRibbonGoldTrim" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ffd666" stop-opacity="0.35"/>
+            <stop offset="50%" stop-color="#ffe79e" stop-opacity="0.92"/>
+            <stop offset="100%" stop-color="#ffd666" stop-opacity="0.35"/>
+          </linearGradient>
+          <linearGradient id="heroSkinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffdfc4"/>
+            <stop offset="100%" stop-color="#f3be96"/>
+          </linearGradient>
+          <linearGradient id="heroCoatGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="70%" stop-color="#f1f5f9"/>
+            <stop offset="100%" stop-color="#dbe4ee"/>
+          </linearGradient>
+          <linearGradient id="heroPantsGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#153957"/>
+            <stop offset="100%" stop-color="#0d263a"/>
+          </linearGradient>
+          <linearGradient id="heroFishBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e0f2fe"/>
+            <stop offset="45%" stop-color="#38bdf8"/>
+            <stop offset="100%" stop-color="#0d263a"/>
+          </linearGradient>
+          <linearGradient id="heroRodGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0d263a"/>
+            <stop offset="55%" stop-color="#D32323"/>
+            <stop offset="100%" stop-color="#0d263a"/>
+          </linearGradient>
+
+          <filter id="heroCharShadow" x="-25%" y="-25%" width="150%" height="150%">
+            <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0d263a" flood-opacity="0.18"/>
+          </filter>
+          <filter id="heroRibbonDepth" x="-15%" y="-15%" width="130%" height="130%">
+            <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0d263a" flood-opacity="0.16"/>
+          </filter>
+
+        </defs>
+
+        <!-- Action-Mode Standing Cartoon Chef-Fisherman Character (Collision-Free Pocket: x=515..755, y=125..408) -->
+        <g class="hero-fisherman-scene" filter="url(#heroCharShadow)">
+          <!-- Dynamic ground shadow pulsing slightly as he braces & reels -->
+          <ellipse cx="576" cy="400" rx="48" ry="8.5" fill="#0d263a" fill-opacity="0.15"/>
+
+          <!-- Dynamic Action-Stance Cartoon Character -->
+          <g class="hero-fisherman-char" transform="translate(576, 318)">
+
+            <!-- Back Planted Bracing Leg & Boot (Leaning into the pull!) -->
+            <g>
+              <path d="M -10 30 Q -20 50, -24 69" fill="none" stroke="url(#heroPantsGrad)" stroke-width="13.5" stroke-linecap="round"/>
+              <path d="M -33 68 L -16 68 C -12 68, -12 78, -18 79 L -36 79 C -40 79, -40 69, -33 68 Z" fill="#0d263a" stroke="#ffffff" stroke-width="1.4"/>
+              <path d="M -35 76.5 L -17 76.5" stroke="#D32323" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Front Bent Lunging Leg & Boot (Athletic Fisherman Action Stance!) -->
+            <g>
+              <path d="M 10 29 Q 24 46, 20 69" fill="none" stroke="url(#heroPantsGrad)" stroke-width="13.5" stroke-linecap="round"/>
+              <path d="M 13 68 L 31 68 C 37 68, 38 79, 31 79 L 14 79 C 10 79, 10 68, 13 68 Z" fill="#0d263a" stroke="#ffffff" stroke-width="1.4"/>
+              <path d="M 14 76.5 L 31 76.5" stroke="#D32323" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Upper Torso + Arms + Rod + Head (All Pulling Back Dynamically in Sync!) -->
+            <g class="hero-fisherman-action-upper">
+              <!-- Fluttering Red Neckerchief / Scarf Tail Streaming Behind Him in Action! -->
+              <path class="hero-scarf-tail" d="M -16 -18 C -34 -22, -44 -14, -52 -20 C -44 -8, -32 -6, -15 -11 Z"
+                    fill="#D32323" stroke="#0d263a" stroke-width="1.6" stroke-linejoin="round"/>
+
+              <!-- Crisp White Double-Breasted Chef Coat (Slightly Angled Back in Pull Pose) -->
+              <path d="M -23 -15 C -24 -23, 21 -22, 23 -14 L 25 31 C 25 38, -24 38, -24 31 Z"
+                    fill="url(#heroCoatGrad)" stroke="#0d263a" stroke-width="2.2" stroke-linejoin="round"/>
+              <!-- Red Coastal Chef Waist Apron & Belt -->
+              <path d="M -23 17 L 24 17 L 25 32 C 25 37, -24 37, -24 32 Z" fill="#D32323" stroke="#0d263a" stroke-width="1.8"/>
+              <rect x="-24" y="14" width="49" height="5" rx="2.5" fill="#0d263a"/>
+              <rect x="-5" y="13.5" width="10" height="6" rx="2" fill="#ffd666" stroke="#0d263a" stroke-width="1"/>
+              <!-- Double-breasted chef buttons -->
+              <circle cx="-6" cy="-4" r="2.1" fill="#0d263a"/>
+              <circle cx="6" cy="-4" r="2.1" fill="#0d263a"/>
+              <circle cx="-6" cy="5.5" r="2.1" fill="#0d263a"/>
+              <circle cx="6" cy="5.5" r="2.1" fill="#0d263a"/>
+
+              <!-- Red Chef Neckerchief Collar -->
+              <path d="M -14 -20 Q 0 -10, 14 -20 L 8 -10 L 0 -5 L -8 -10 Z" fill="#D32323" stroke="#0d263a" stroke-width="1.6" stroke-linejoin="round"/>
+
+              <!-- Back Left Arm Bracing Firmly on Rod Grip -->
+              <path d="M -18 -10 C -28 2, -16 14, 6 11" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+              <path d="M -18 -10 C -28 2, -16 14, 6 11" fill="none" stroke="#0d263a" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="8" cy="10" r="6.8" fill="url(#heroSkinGrad)" stroke="#0d263a" stroke-width="1.8"/>
+
+              <!-- Expressive Action Cartoon Head Looking Excitedly Up at the Leaping Catch! -->
+              <g class="hero-fisherman-head" transform="translate(-2, -45)">
+                <!-- Ears -->
+                <circle cx="-22" cy="4" r="5.5" fill="url(#heroSkinGrad)" stroke="#0d263a" stroke-width="1.8"/>
+                <circle cx="22" cy="4" r="5.5" fill="url(#heroSkinGrad)" stroke="#0d263a" stroke-width="1.8"/>
+                <!-- Head -->
+                <circle cx="0" cy="0" r="23" fill="url(#heroSkinGrad)" stroke="#0d263a" stroke-width="2.2"/>
+                <!-- Neat Hair Under Hat -->
+                <path d="M -21 -7 C -23 -16, -12 -22, 0 -22 C 13 -22, 23 -15, 21 -7 C 14 -13, -14 -13, -21 -7 Z" fill="#0d263a"/>
+
+                <!-- Bouncy Jaunty White Chef Toque Hat Tilted With Action Momentum! -->
+                <g class="hero-chef-hat-bounce" transform="translate(-2, -22) rotate(-10)">
+                  <path d="M -21 6 C -29 -6, -21 -23, -7 -19 C -2 -29, 14 -27, 17 -17 C 28 -18, 30 -3, 21 6 Z"
+                        fill="#ffffff" stroke="#0d263a" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M -7 -15 Q -5 -5, -7 2" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M 8 -14 Q 6 -4, 7 2" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+                  <rect x="-21" y="2" width="42" height="7.5" rx="3" fill="#D32323" stroke="#0d263a" stroke-width="1.8"/>
+                  <circle cx="0" cy="5.8" r="2.2" fill="#ffd666"/>
+                </g>
+
+                <!-- Excited Eyes Tracking the Fish Catch -->
+                <g class="hero-fisherman-eyes">
+                  <ellipse cx="-6.5" cy="-1" rx="3.5" ry="4.5" fill="#0d263a"/>
+                  <circle cx="-5" cy="-2.5" r="1.5" fill="#ffffff"/>
+                  <ellipse cx="9.5" cy="-1" rx="3.5" ry="4.5" fill="#0d263a"/>
+                  <circle cx="11" cy="-2.5" r="1.5" fill="#ffffff"/>
+                </g>
+                <!-- Expressive Action Eyebrows -->
+                <path d="M -12 -9 Q -6 -13, -2 -9" fill="none" stroke="#0d263a" stroke-width="2.1" stroke-linecap="round"/>
+                <path d="M 5 -10 Q 10 -14, 15 -9" fill="none" stroke="#0d263a" stroke-width="2.1" stroke-linecap="round"/>
+                <!-- Cute Nose + Rosy Cheeks -->
+                <path d="M 2 1 Q 5 4.5, 2 6.5" fill="none" stroke="#d98a5b" stroke-width="1.8" stroke-linecap="round"/>
+                <ellipse cx="-13" cy="6.5" rx="3.8" ry="2.2" fill="#fb7185" fill-opacity="0.55"/>
+                <ellipse cx="15" cy="6.5" rx="3.8" ry="2.2" fill="#fb7185" fill-opacity="0.55"/>
+                <!-- Big Excited Open Laughing Smile + Mustache -->
+                <path d="M -9 9.5 C -5 5.5, -1 7.5, 1.5 9.5 C 4 7.5, 8 5.5, 11.5 9.5 C 8 12.5, 4 11.5, 1.5 10.5 C -1 11.5, -5 12.5, -9 9.5 Z" fill="#0d263a"/>
+                <path d="M -6 11.5 Q 1.5 20, 9 11.5 Z" fill="#D32323" stroke="#0d263a" stroke-width="1.5"/>
+                <path d="M -4 12.5 Q 1.5 15, 7 12.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+
+              <!-- ===== ACTION FISHING ROD + FAST-SPINNING REEL ("FISHING ROLL") + SPLASHING CATCH ===== -->
+              <g class="hero-fishing-rig">
+                <!-- Cork Rod Handle -->
+                <line x1="-1" y1="15" x2="27" y2="-5" stroke="#b45309" stroke-width="6.5" stroke-linecap="round"/>
+                <line x1="-1" y1="15" x2="27" y2="-5" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round"/>
+
+                <!-- Flexing Action Fishing Rod Bending Under the Lively Fish Catch! -->
+                <g class="hero-rod-flex-group">
+                  <path class="hero-fishing-rod"
+                        d="M 25 -4 Q 82 -76, 122 -148 Q 138 -176, 152 -184"
+                        fill="none" stroke="url(#heroRodGrad)" stroke-width="4.2" stroke-linecap="round"/>
+                  <!-- Rod Line Guide Rings -->
+                  <circle cx="62" cy="-46" r="2.6" fill="none" stroke="#0d263a" stroke-width="1.5"/>
+                  <circle cx="99" cy="-106" r="2.4" fill="none" stroke="#0d263a" stroke-width="1.4"/>
+                  <circle cx="131" cy="-159" r="2.2" fill="none" stroke="#0d263a" stroke-width="1.3"/>
+                  <circle cx="152" cy="-184" r="2.8" fill="#D32323" stroke="#0d263a" stroke-width="1.2"/>
+
+                  <!-- Dynamic Comic Action Motion Arcs Near Flexing Rod Tip! -->
+                  <path class="hero-action-swoosh" d="M 134 -198 Q 148 -206, 162 -196" fill="none" stroke="#D32323" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.65"/>
+                  <path class="hero-action-swoosh hero-action-swoosh-2" d="M 140 -206 Q 154 -213, 166 -204" fill="none" stroke="#0d263a" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.45"/>
+
+                  <!-- Silky Action Line + Plunging Bobber + Synchronized "Fish Getting Hooked & Reeled!" Action -->
+                  <g class="hero-fish-dangle" transform="translate(152, -184)">
+                    <!-- Taut shimmering fishing line stretching under tug -->
+                    <path class="hero-fishing-line-tug" d="M 0 0 Q -6 42, -16 94" fill="none" stroke="#0d263a" stroke-width="1.5" stroke-dasharray="3 2" stroke-opacity="0.8"/>
+
+                    <!-- Bouncing / Plunging Red & White Fishing Bobber -->
+                    <g class="hero-bobber-plunge" transform="translate(-6, 38)">
+                      <circle r="7.4" fill="#ffffff" stroke="#0d263a" stroke-width="1.5"/>
+                      <path d="M -7.4 0 A 7.4 7.4 0 0 1 7.4 0 Z" fill="#D32323" stroke="#0d263a" stroke-width="1.2"/>
+                      <circle cx="-2" cy="-2.5" r="1.5" fill="#ffffff" fill-opacity="0.8"/>
+                    </g>
+
+                    <!-- Golden-Red Comic Strike Flash ("BITE / HOOKED!") right at the Hook -->
+                    <g class="hero-hook-strike-burst" transform="translate(-17, 90)">
+                      <path d="M 0 -16 L 3 -5 L 15 -8 L 6 0 L 14 10 L 2 5 L -4 16 L -5 4 L -16 6 L -6 -2 L -13 -12 L -2 -6 Z"
+                            fill="#ffd666" stroke="#D32323" stroke-width="1.4" stroke-linejoin="round"/>
+                      <text x="-2.5" y="4" font-size="11" font-weight="900" fill="#D32323" font-family="sans-serif">!</text>
+                    </g>
+
+                    <!-- Fish Getting Hooked ("Fasna") -> Thrashing & Pulling -> Reeling Up! -->
+                    <g class="hero-caught-fish" transform="translate(-18, 96) rotate(-16)">
+                      <!-- Gleaming curved fish hook right in the fish's biting mouth -->
+                      <path d="M 0 -14 L 0 -2 C 0 4, 7 4, 7 -2" fill="none" stroke="#0d263a" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="0" cy="-14" r="1.6" fill="#ffd666" stroke="#0d263a" stroke-width="1"/>
+                      <!-- Animated Water Splash Bursts as the Fish Struggles on the Hook! -->
+                      <g class="hero-water-splash">
+                        <path d="M -13 6 Q -21 15, -13 23" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                        <path d="M 52 -16 Q 66 -21, 68 -10" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+                        <path d="M 56 10 Q 70 13, 67 22" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="-11" cy="-7" r="3" fill="#38bdf8"/>
+                        <circle cx="16" cy="23" r="2.6" fill="#0ea5e9"/>
+                        <circle cx="64" cy="-2" r="2.8" fill="#38bdf8"/>
+                      </g>
+                      <!-- Glossy Fish Body with Open Hooked Mouth -->
+                      <path d="M 5 -5 C 16 -15, 36 -13, 47 0 C 36 13, 16 15, 5 5 L 1 1 L 5 -5 Z"
+                            fill="url(#heroFishBodyGrad)" stroke="#0d263a" stroke-width="2.1" stroke-linejoin="round"/>
+                      <!-- Little open biting mouth grabbing the hook! -->
+                      <path d="M 1 0 Q 6 -3, 9 -1 Q 6 3, 1 1 Z" fill="#D32323" stroke="#0d263a" stroke-width="1.2"/>
+                      <!-- Rapidly Thrashing Tail Fin -->
+                      <path class="hero-fish-tail" d="M 45 0 L 63 -14 C 58 -4, 58 4, 63 14 Z" fill="#0ea5e9" stroke="#0d263a" stroke-width="1.8" stroke-linejoin="round"/>
+                      <!-- Dorsal & belly fins -->
+                      <path d="M 16 -11 Q 25 -19, 34 -9" fill="#38bdf8" stroke="#0d263a" stroke-width="1.5"/>
+                      <path d="M 19 11 Q 25 17, 31 10" fill="#bae6fd" stroke="#0d263a" stroke-width="1.4"/>
+                      <!-- Silver belly shine + mackerel stripes -->
+                      <path d="M 11 3.5 Q 23 8.5, 36 3.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-opacity="0.75" stroke-linecap="round"/>
+                      <path d="M 21 -8 L 19 -1 M 28 -8 L 26 0 M 35 -6 L 33 0" stroke="#0d263a" stroke-width="1.5" stroke-opacity="0.48" stroke-linecap="round"/>
+                      <!-- Wide Surprised Cartoon Fish Eye ("Got Hooked!") -->
+                      <circle cx="12" cy="-3" r="3.8" fill="#ffffff" stroke="#0d263a" stroke-width="1.3"/>
+                      <circle cx="10.8" cy="-3" r="1.7" fill="#0d263a"/>
+                    </g>
+                  </g>
+                </g>
+
+                <!-- Fast-Spinning Action Fishing Reel ("Fishing Roll") with Orbiting Cranking Hand! -->
+                <g transform="translate(38, -5)">
+                  <line x1="-2" y1="-5" x2="3" y2="6" stroke="#0d263a" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="5" cy="11" r="12" fill="#0d263a" stroke="#ffffff" stroke-width="1.8"/>
+                  <circle cx="5" cy="11" r="7.5" fill="#ffd666" stroke="#D32323" stroke-width="1.6"/>
+                  <!-- Fast Action Rotating Reel Crank + Motion Arc -->
+                  <g transform="translate(5, 11)">
+                    <g>
+                      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.15s" repeatCount="indefinite"/>
+                      <line x1="0" y1="0" x2="13" y2="0" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+                      <line x1="0" y1="0" x2="-7" y2="0" stroke="#D32323" stroke-width="2" stroke-linecap="round"/>
+                      <circle cx="13" cy="0" r="3.6" fill="#D32323" stroke="#ffffff" stroke-width="1.2"/>
+                      <circle cx="0" cy="0" r="2.5" fill="#0d263a"/>
+                    </g>
+                  </g>
+                </g>
+
+                <!-- Front Right Action Arm & Hand Pumping/Cranking the Fishing Reel! -->
+                <g class="hero-reel-crank-arm">
+                  <path d="M 18 -10 C 30 -7, 36 1, 45 5" fill="none" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round"/>
+                  <path d="M 18 -10 C 30 -7, 36 1, 45 5" fill="none" stroke="#0d263a" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="47" cy="5.5" r="6.5" fill="url(#heroSkinGrad)" stroke="#0d263a" stroke-width="1.8"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- Dynamic Action Sparkles Around the Catch -->
+        <g class="hero-ribbon-sparkle hero-ribbon-sparkle-1" transform="translate(744, 136)">
+          <path d="M 0 -6 L 1.4 -1.4 L 6 0 L 1.4 1.4 L 0 6 L -1.4 1.4 L -6 0 L -1.4 -1.4 Z" fill="#ffd666"/>
+        </g>
+        <g class="hero-ribbon-sparkle hero-ribbon-sparkle-2" transform="translate(658, 198)">
+          <path d="M 0 -5 L 1.2 -1.2 L 5 0 L 1.2 1.2 L 0 5 L -1.2 1.2 L -5 0 L -1.2 -1.2 Z" fill="#D32323" fill-opacity="0.6"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-container">
+
+      <!-- Left Content (Exact Editorial Layout Matching Reference) -->
+      <div class="hero-left hero-editorial-left">
+        <!-- 1. Eyebrow Kicker with Flanking Hairlines -->
+        <div class="hero-eyebrow" aria-label="Premium Meat and Seafood">
+          <span class="hero-eyebrow-line" aria-hidden="true"></span>
+          <span class="hero-eyebrow-ornament" aria-hidden="true"><i class="fa-solid fa-leaf"></i></span>
+          <span class="hero-eyebrow-text">PREMIUM <em>MEAT</em> &amp; SEAFOOD</span>
+          <span class="hero-eyebrow-ornament" aria-hidden="true"><i class="fa-solid fa-leaf"></i></span>
+          <span class="hero-eyebrow-line" aria-hidden="true"></span>
+        </div>
+
+        <!-- 2. Two-Tone Bold Italic Editorial Headline -->
+        <h1 class="hero-title hero-slide-copy" id="heroHeadline">
+          <span class="hero-headline-slot">
+            <span class="hero-headline-pair hero-headline-current">
+              <span class="hero-hl-navy">Tender, Farm-Fresh Cuts</span>
+              <span class="hero-hl-red">Processed with Strict Hygiene</span>
+            </span>
+          </span>
+        </h1>
+
+        <!-- 3. Clean Three-Word Trust Subtitle -->
+        <p class="hero-subline" id="heroDescription">Fresh <span>•</span> Clean <span>•</span> Safe for Cooking</p>
+
+        <!-- 4. Soft Blush 3-Feature Capsule Strip -->
+        <div class="hero-trust-capsule" aria-label="Freshness guarantees">
+          <div class="hero-trust-chip">
+            <span class="hero-trust-ring" aria-hidden="true"><i class="fa-solid fa-leaf"></i></span>
+            <span class="hero-trust-label"><strong>Farm Fresh</strong>Sourcing</span>
+          </div>
+          <div class="hero-trust-chip">
+            <span class="hero-trust-ring" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+            <span class="hero-trust-label"><strong>Hygienic</strong>Processing</span>
+          </div>
+          <div class="hero-trust-chip">
+            <span class="hero-trust-ring" aria-hidden="true"><i class="fa-regular fa-snowflake"></i></span>
+            <span class="hero-trust-label"><strong>Cold-Chain</strong>Freshness</span>
+          </div>
+        </div>
+
+        <!-- 5. Signature Two-Tone Slanted Offer Ribbon -->
+        <div class="hero-offer-ribbon" aria-label="Only First Order 20% OFF">
+          <span class="hero-ribbon-navy"><span>Only First Order</span></span>
+          <span class="hero-ribbon-red">
+            <span>20% OFF</span>
+            <span class="hero-ribbon-sparks" aria-hidden="true"><i></i><i></i><i></i></span>
+          </span>
+        </div>
+
+        <!-- 6. Dual Pill CTA Buttons -->
+        <div class="hero-buttons">
+          <button type="button" class="hero-cta-primary" onclick="scrollToCategories()">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>BUY NOW</span>
+            <span class="hero-cta-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+          <button type="button" class="hero-cta-secondary" data-open-schedule="true">
+            <i class="fa-regular fa-calendar-days"></i>
+            <span>Schedule Delivery</span>
+          </button>
+        </div>
+
+        <!-- 7. Elevated White Category Icon Tray (Exact 6-Card Clean Viewport, Zero Edge Clipping) -->
+        <div class="hero-tray-shell">
+          <div class="hero-vector-viewport" aria-label="Food categories">
+          <div class="hero-vector-pills">
+          <button type="button" class="vector-pill-card" data-food-icon="🐟" onclick="navigateHeroCategory('fish', this)" title="Fish">
+            <span class="vector-icon-circle" data-icon="🐟" style="--icon-color: #1976d2" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Fish icon" xmlns="http://www.w3.org/2000/svg" class="vector-food-svg"><path d="M55 32C46 18 29 17 17 23C11 26 8 30 6 32C8 35 11 39 17 42C29 47 46 45 55 32Z" fill="#64b5f6" stroke="#1455a0" stroke-width="3"/><path d="M53 32L62 21V43L53 32Z" fill="#1976d2" stroke="#1455a0" stroke-width="3"/><circle cx="18" cy="30" r="2.5" fill="#102a43"/><path d="M30 22C27 28 27 35 30 42M39 22C36 28 36 35 39 42" stroke="#d9efff" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </span>
+            <span class="vector-pill-label">Fish</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🦐" onclick="navigateHeroCategory('prawns', this)" title="Prawns">
+            <span class="vector-icon-circle" data-icon="🦐" style="--icon-color: #e85d24" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Prawns icon" xmlns="http://www.w3.org/2000/svg" class="vector-food-svg"><path d="M20 15C30 8 45 13 48 25C52 38 43 47 31 45C22 44 16 37 17 29C18 23 22 20 28 19C34 18 39 22 39 27C39 32 35 35 31 34" fill="none" stroke="#e85d24" stroke-width="8" stroke-linecap="round"/><path d="M21 17L14 10M23 15L22 7M18 42L10 48M23 45L19 54M29 46L29 56" stroke="#a83c1b" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="17" r="2" fill="#17212b"/></svg>
+            </span>
+            <span class="vector-pill-label">Prawns</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🦐" onclick="navigateHeroCategory('seafood', this)" title="Sea Food">
+            <span class="vector-icon-circle" data-icon="🦐" style="--icon-color: #e85d24" aria-hidden="true">
+              <img src="/assets/images/category-seafood.png" alt="Fish and prawn seafood icon" class="category-icon-image" loading="lazy" decoding="async">
+            </span>
+            <span class="vector-pill-label">Sea Food</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🦀" onclick="navigateHeroCategory('crabs', this)" title="Crabs">
+            <span class="vector-icon-circle" data-icon="🦀" style="--icon-color: #d94135" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Crabs icon" xmlns="http://www.w3.org/2000/svg" class="vector-food-svg"><path d="M19 25C20 15 44 15 45 25L42 39C38 47 26 47 22 39L19 25Z" fill="#f15b4a" stroke="#a82324" stroke-width="3"/><path d="M24 21V15M40 21V15" stroke="#a82324" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="13" r="4" fill="#fff" stroke="#a82324" stroke-width="2"/><circle cx="40" cy="13" r="4" fill="#fff" stroke="#a82324" stroke-width="2"/><circle cx="24" cy="13" r="1.5" fill="#17212b"/><circle cx="40" cy="13" r="1.5" fill="#17212b"/><path d="M20 29L11 24L7 29L13 34M44 29L53 24L57 29L51 34M22 38L12 42M42 38L52 42M22 43L17 51M42 43L47 51" fill="none" stroke="#a82324" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="vector-pill-label">Crabs</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🐔" onclick="navigateHeroCategory('chicken', this)" title="Chicken">
+            <span class="vector-icon-circle" data-icon="🐔" style="--icon-color: #c94532" aria-hidden="true">
+              <img src="/assets/images/category-hen.png" alt="Hen icon" class="category-icon-image" loading="lazy" decoding="async">
+            </span>
+            <span class="vector-pill-label">Chicken</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🐐" onclick="navigateHeroCategory('mutton', this)" title="Mutton">
+            <span class="vector-icon-circle" data-icon="🐐" style="--icon-color: #8b3b32" aria-hidden="true">
+              <svg viewBox="0 0 80 80" role="img" aria-label="Mutton steak cut icon" class="mutton-steak-icon" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="32" fill="#d9e4f4" stroke="#465365" stroke-width="3"/>
+                <path d="M15 46c4-8 11-7 18-11 8-5 17-12 27-8 8 3 10 14 6 21-4 8-13 8-21 6-8-2-13 6-23 5-8-1-11-6-7-13Z" fill="#9fb2cf" stroke="#465365" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M22 47c4-5 9-4 15-8 8-5 16-10 22-7 5 2 6 8 3 13-3 5-9 5-16 3-8-2-13 5-21 4-5 0-7-2-3-5Z" fill="#dce5f2" stroke="#465365" stroke-width="2.4" stroke-linejoin="round"/>
+                <circle cx="51" cy="35" r="4" fill="#f4f7fc" opacity=".9"/>
+              </svg>
+              <img src="/assets/images/category-goat.png" alt="Mutton goat icon" class="category-icon-image" loading="lazy" decoding="async">
+            </span>
+            <span class="vector-pill-label">Mutton</span>
+          </button>
+          <button type="button" class="vector-pill-card" data-food-icon="🥒" onclick="navigateHeroCategory('pickles', this)" title="Pickles">
+            <span class="vector-icon-circle" data-icon="🥒" style="--icon-color: #4f8a3c" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img" aria-label="Pickles icon" xmlns="http://www.w3.org/2000/svg" class="vector-food-svg"><path d="M20 15H44L42 21L46 47C47 52 43 56 38 56H26C21 56 17 52 18 47L22 21L20 15Z" fill="#d8edbb" stroke="#497535" stroke-width="3"/><path d="M20 15H44V22H20Z" fill="#759b3d" stroke="#497535" stroke-width="3"/><path d="M27 29C24 35 25 41 29 45M37 27C34 34 35 40 39 44" stroke="#5a913c" stroke-width="5" stroke-linecap="round"/></svg>
+            </span>
+            <span class="vector-pill-label">Pickles</span>
+          </button>
+          <button type="button" class="vector-pill-card" onclick="navigateHeroCategory('starters', this)" title="Ready to Cook">
+            <span class="vector-icon-circle" aria-hidden="true"></span>
+            <span class="vector-pill-label">Ready to Cook</span>
+          </button>
+          <button type="button" class="vector-pill-card" onclick="navigateHeroCategory('eggs', this)" title="Eggs">
+            <span class="vector-icon-circle" aria-hidden="true"></span>
+            <span class="vector-pill-label">Eggs</span>
+          </button>
+          <button type="button" class="vector-pill-card" onclick="navigateHeroCategory('combos', this)" title="Combo">
+            <span class="vector-icon-circle" aria-hidden="true"></span>
+            <span class="vector-pill-label">Combo</span>
+          </button>
+          </div>
+          </div>
+        </div>
+        <div class="hero-category-results" id="heroCategoryResults" aria-live="polite" hidden></div>
+      </div>
+
+          <!-- Right Graphic / Open-Air Sculpted Porcelain Culinary Pedestal Stage -->
+          <div class="hero-right">
+            <div class="hero-red-backdrop hero-composite hero-porcelain-stage">
+              <!-- Subtle Rotating Conic Orbital Arc Ring -->
+              <div class="hero-orbit-arc" aria-hidden="true"></div>
+              <!-- Sculpted Porcelain Studio Disc -->
+              <div class="hero-porcelain-disc" aria-hidden="true"></div>
+
+              <!-- Refined Minimal Jewelry-Style First-Order Offer Pill (2 o'clock) -->
+              <div class="hero-discount-stamp">
+                <span class="discount-badge-red">
+                  <span class="discount-val" id="heroDiscount">20%</span>
+                  <span class="discount-txt">OFF</span>
+                </span>
+                <span class="discount-kicker">FIRST ORDER</span>
+              </div>
+
+              <!-- 3D Pop-Out Full-Scale Platter Stage (Click to shop active category) -->
+              <div class="hero-image-wrap" data-hero-banner-click="true" style="cursor:pointer;" aria-label="Shop this category">
+                <img id="heroFoodImage" src="/assets/images/hero-mutton.png"
+                  alt="Fresh mutton cuts on a serving platter" class="hero-food-img" fetchpriority="high" decoding="async">
+              </div>
+
+              <!-- Single Sleek Frosted Glass Editorial Spec Ribbon Beneath Pedestal -->
+              <div class="hero-editorial-ribbon">
+                <span class="hero-ribbon-item">
+                  <i class="fa-solid fa-bolt"></i>
+                  <strong>90–180 Min</strong>
+                  <small>Hyderabad</small>
+                </span>
+                <span class="hero-ribbon-div" aria-hidden="true"></span>
+                <span class="hero-ribbon-item">
+                  <i class="fa-solid fa-scissors"></i>
+                  <strong>Cut Fresh</strong>
+                  <small>On Order</small>
+                </span>
+                <span class="hero-ribbon-div hero-ribbon-hide-sm" aria-hidden="true"></span>
+                <span class="hero-ribbon-item hero-ribbon-hide-sm">
+                  <i class="fa-solid fa-star"></i>
+                  <strong>4.9</strong>
+                  <small>0–4°C Hygienic</small>
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 2: EXPLORE CATEGORIES (Flagship Luxury Card Grid)
+       ======================================================== -->
+  <section class="categories-section container-fluid" id="categories" data-cms-key="shop_by_category">
+    <div class="cat-header-row">
+      <div class="cat-header-left">
+        <span class="cat-eyebrow-pill"><span class="cat-eyebrow-dot"></span> <span data-cms-badge>SHOP BY DEPARTMENT</span></span>
+        <h2 class="cat-heading store-section-title" data-cms-title>Explore Categories</h2>
+      </div>
+      <div class="cat-header-right">
+        <span class="delivery-time-pill">
+          <i class="fa-solid fa-motorcycle"></i> <strong>Hyderabad Doorstep Delivery</strong>
+          <span class="cat-delivery-meta">&bull; 90&ndash;180 Min</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Symmetric 6x2 Luxury Category Showcase -->
+    <div class="category-circles-grid">
+
+      <!-- Row 1 -->
+      <a class="cat-circle-card" href="/?category=prawns" onclick="openCategoryLink(event, 'prawns')">
+        <span class="cat-card-tag">Fresh Catch</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-prawns.jpg" alt="Prawns" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Prawns</span>
+          <span class="cat-circle-sub">Deveined &amp; Tiger</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=crabs" onclick="openCategoryLink(event, 'crabs')">
+        <span class="cat-card-tag">Coastal</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-crabs.jpg" alt="Crabs" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Crabs</span>
+          <span class="cat-circle-sub">Blue &amp; Mud Crabs</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=chicken" onclick="openCategoryLink(event, 'chicken')">
+        <span class="cat-card-tag cat-card-tag--hot">Popular</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-chicken.jpg" alt="Chicken" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Chicken</span>
+          <span class="cat-circle-sub">Curry &amp; Boneless</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=mutton" onclick="openCategoryLink(event, 'mutton')">
+        <span class="cat-card-tag cat-card-tag--hot">Bestseller</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-mutton.jpg" alt="Mutton" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Mutton</span>
+          <span class="cat-circle-sub">Tender Goat Cuts</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=seafood" onclick="openCategoryLink(event, 'seafood')">
+        <span class="cat-card-tag">Daily Dock</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-sea-food.jpg" alt="Sea Food" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Sea Food</span>
+          <span class="cat-circle-sub">Vanjaram &amp; Pomfret</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=fish" onclick="openCategoryLink(event, 'fish')">
+        <span class="cat-card-tag">River Fresh</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-fresh-water-fish.jpg" alt="Fresh Water Fish" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Fresh Water Fish</span>
+          <span class="cat-circle-sub">Rohu &amp; Korameenu</span>
+        </div>
+      </a>
+
+      <!-- Row 2 -->
+      <a class="cat-circle-card" href="/?category=starters" onclick="openCategoryLink(event, 'starters')">
+        <span class="cat-card-tag">Chef Prep</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-ready-to-cook.jpg" alt="Ready to Cook" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Ready to Cook</span>
+          <span class="cat-circle-sub">Marinated Tikka</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=starters" onclick="openCategoryLink(event, 'starters')">
+        <span class="cat-card-tag">10 Min Fry</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-ready-to-fry.jpg" alt="Ready to Fry" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Ready to Fry</span>
+          <span class="cat-circle-sub">Crispy Snacks</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=combos" onclick="openCategoryLink(event, 'combos')">
+        <span class="cat-card-tag cat-card-tag--hot">Save 20%</span>
+        <div class="cat-circle-img-wrap">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=300&q=80" alt="Combos" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Combos</span>
+          <span class="cat-circle-sub">Party &amp; Feast Packs</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=eggs" onclick="openCategoryLink(event, 'eggs')">
+        <span class="cat-card-tag">Farm Fresh</span>
+        <div class="cat-circle-img-wrap">
+          <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=300&q=80" alt="Eggs" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Eggs</span>
+          <span class="cat-circle-sub">Country &amp; Brown</span>
+        </div>
+      </a>
+
+      <a class="cat-circle-card" href="/?category=pickles" onclick="openCategoryLink(event, 'pickles')">
+        <span class="cat-card-tag">Homemade</span>
+        <div class="cat-circle-img-wrap">
+          <img src="/assets/images/explore-pickles.jpg" alt="Pickles" loading="lazy" decoding="async">
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">Pickles</span>
+          <span class="cat-circle-sub">Authentic Non-Veg</span>
+        </div>
+      </a>
+
+      <!-- 12th Symmetric Action Tile: View Full Catalog -->
+      <a class="cat-circle-card cat-circle-card--all" href="/shop">
+        <span class="cat-card-tag cat-card-tag--navy">All Cuts</span>
+        <div class="cat-all-orb">
+          <i class="fa-solid fa-grid-2" aria-hidden="true"></i>
+          <i class="fa-solid fa-arrow-right cat-all-arrow" aria-hidden="true"></i>
+        </div>
+        <div class="cat-card-meta">
+          <span class="cat-circle-title">View All Menu</span>
+          <span class="cat-circle-sub">50+ Fresh Cuts</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- From Our Menu: icon filters and animated product cards -->
+  <section class="from-menu-section container-fluid" id="from-our-menu">
+    <div class="category-page-heading">
+      <h2 class="from-menu-title store-section-title" id="categoryPageTitle">From Our Menu</h2><nav class="shop-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><span id="shopCrumbTitle" aria-current="page">All Products</span></nav>
+    </div>
+    <div class="from-menu-toolbar" aria-label="Menu categories">
+      <div class="from-menu-tabs" role="tablist" aria-label="Filter menu items">
+        <a class="from-menu-tab active" role="tab" aria-selected="true" data-category="all" href="/?category=all" onclick="openCategoryLink(event, 'all')"><i class="fa-solid fa-utensils" aria-hidden="true"></i> All</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="seafood" href="/?category=seafood" onclick="openCategoryLink(event, 'seafood')"><svg class="menu-seafood-icon" viewBox="0 0 32 32" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M4 12c4-5 10-5 14 0-4 5-10 5-14 0Zm14 0 5-4v8l-5-4Z" fill="#54b6c5" stroke="#237f91" stroke-width="1.6" stroke-linejoin="round"/><circle cx="8" cy="11" r=".8" fill="#174c5a"/><path d="M20 22c2-4 7-5 9-2 2 3-1 7-5 7-2 0-3-1-3-2 0-2 3-3 5-1m-4-5-1-3m4 3 2-3" fill="none" stroke="#e47743" stroke-width="1.8" stroke-linecap="round"/><path d="M3 22c3 3 7 4 11 4" fill="none" stroke="#237f91" stroke-width="1.6" stroke-linecap="round"/></svg> Sea Food</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="fish" href="/?category=freshwater" onclick="openCategoryLink(event, 'freshwater')"><i class="fa-solid fa-fish" aria-hidden="true"></i> Freshwater Fish</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="prawns" href="/?category=prawns" onclick="openCategoryLink(event, 'prawns')"><i class="fa-solid fa-shrimp" aria-hidden="true"></i> Prawns</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="crabs" href="/?category=crabs" onclick="openCategoryLink(event, 'crabs')"><i class="fa-solid fa-spider" aria-hidden="true"></i> Crabs</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="chicken" href="/?category=chicken" onclick="openCategoryLink(event, 'chicken')"><i class="fa-solid fa-kiwi-bird" aria-hidden="true"></i> Chicken</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="mutton" href="/?category=mutton" onclick="openCategoryLink(event, 'mutton')"><i class="fa-solid fa-bone" aria-hidden="true"></i> Mutton</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="pickles" href="/?category=pickles" onclick="openCategoryLink(event, 'pickles')"><i class="fa-solid fa-pepper-hot" aria-hidden="true"></i> Pickles</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="starters" href="/?category=starters" onclick="openCategoryLink(event, 'starters')"><i class="fa-solid fa-fire-burner" aria-hidden="true"></i> Ready to Cook</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="eggs" href="/?category=eggs" onclick="openCategoryLink(event, 'eggs')"><i class="fa-solid fa-egg" aria-hidden="true"></i> Eggs</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="combos" href="/?category=combos" onclick="openCategoryLink(event, 'combos')"><i class="fa-solid fa-box-open" aria-hidden="true"></i> Combo</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="exotic" href="/?category=exotic" onclick="openCategoryLink(event, 'exotic')"><i class="fa-solid fa-feather" aria-hidden="true"></i> Exotic</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="boneless" href="/?category=boneless" onclick="openCategoryLink(event, 'boneless')"><i class="fa-solid fa-drumstick-bite" aria-hidden="true"></i> Boneless</a>
+        <a class="from-menu-tab" role="tab" aria-selected="false" data-category="coldcuts" href="/?category=coldcuts" onclick="openCategoryLink(event, 'coldcuts')"><i class="fa-solid fa-snowflake" aria-hidden="true"></i> Cold Cuts</a>
+      </div>
+      <button class="from-menu-view-all" onclick="showAllFromMenu()">View All</button>
+    </div>
+
+    <div class="catalog-layout">
+      <form id="catalogFilters" hidden>
+        <h3>Current Search</h3>
+        <div id="filterChips"></div>
+        <fieldset><legend>Refine by Category</legend><div id="filterCategories"></div></fieldset>
+        <fieldset><legend>Price Range</legend>
+          <label>Minimum <output id="minimumValue"></output><input name="minimum" type="range" min="0" value="0"></label>
+          <label>Maximum <output id="maximumValue"></output><input name="maximum" type="range" min="0"></label>
+        </fieldset>
+        <label>Sort by <select name="sorting"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label>
+        <button type="reset">Clear filters</button>
+        <p id="filterCount" role="status"></p>
+      </form>
+      <div class="from-menu-grid row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3" id="fromMenuGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 4 & 5: TODAY'S MENU & BEST SELLING
+       ======================================================== -->
+  <div class="featured-menu-band">
+  <section class="today-menu-section" id="today-menu" data-cms-key="todays_menu">
+    <div class="menu-header store-section-header product-carousel-header">
+      <h2 class="store-section-title" data-cms-title>Today's Menu</h2>
+      <div class="product-carousel-controls">
+        <button type="button" class="product-carousel-arrow" onclick="scrollTodayMenuCarousel(-1)" aria-label="Previous menu item" aria-controls="today-menu-slides"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+        <button type="button" class="product-carousel-arrow" onclick="scrollTodayMenuCarousel(1)" aria-label="Next menu item" aria-controls="today-menu-slides"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+
+    <div class="today-menu-grid" id="today-menu-slides" tabindex="0" role="group" aria-label="Today's menu items">
+      <article class="today-card" data-menu-category="chicken" data-product-id="chicken-biryani-cuts" data-product-badges="Fresh Cut">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Chicken-Biryani-Cuts.jpg" onerror="this.onerror=null; this.src='/assets/images/raw-chicken-board.png';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Chicken Biryani Cuts</h4>
+        <p class="today-card-desc">Juicy bone-in chicken pieces specially cut for aromatic Hyderabadi dum biryani, slow-cooked curries, and rich gravies.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('chicken-biryani-cuts')" aria-label="Add Chicken Biryani Cuts, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="mutton" data-product-id="p1" data-product-badges="Top Seller|Fresh Cut">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Mutton-Biryani-Cuts.jpg" onerror="this.onerror=null; this.src='/assets/images/quality-mutton.jpg';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Mutton Biryani Cuts</h4>
+        <p class="today-card-desc">Tender, marbled goat meat cuts trimmed for authentic dum biryani, slow-braised kormas, and festive family feasts.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('p1')" aria-label="Add Mutton Biryani Cuts, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="fish" data-product-id="seer-fish-vanjaram-300g" data-product-badges="Premium">
+        <div class="today-card-img"><img src="/assets/images/hero-fish.png" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Seer Fish / Vanjaram</h4>
+        <p class="today-card-desc">Firm, meaty kingfish steaks with minimal bones, ideal for crispy South Indian tawa fry, masala grills, and tangy curries.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('seer-fish-vanjaram-300g')" aria-label="Add Seer Fish / Vanjaram, 300 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="prawns" data-product-id="big-white-prawns-300g">
+        <div class="today-card-img"><img src="/assets/images/quality-prawns.jpg" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Big White Prawns</h4>
+        <p class="today-card-desc">Sweet, plump coastal white prawns cleaned fresh for butter garlic toss, spicy Andhra prawn fry, and rich coconut curries.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('big-white-prawns-300g')" aria-label="Add Big White Prawns, 300 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="chicken" data-product-id="p13">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Chicken-Curry-Cuts.JPG" onerror="this.onerror=null; this.src='/assets/images/raw-chicken-board.png';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Chicken Curry Cuts</h4>
+        <p class="today-card-desc">Skinless, bone-in chicken pieces balanced with breast and thigh portions for everyday homestyle curries and masala roasts.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('p13')" aria-label="Add Chicken Curry Cuts, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="mutton" data-product-id="mutton-boneless">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Mutton-Boneless.jpg" onerror="this.onerror=null; this.src='/assets/images/quality-mutton.jpg';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Mutton Boneless</h4>
+        <p class="today-card-desc">100% boneless, hand-trimmed goat cubes that cook tender and juicy in kebabs, pepper fry, and rich Mughlai gravies.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('mutton-boneless')" aria-label="Add Mutton Boneless, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="fish" data-product-id="black-pomfret-chanduva">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Black-Pomfret.png" onerror="this.onerror=null; this.src='/assets/images/hero-black-fish.png';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Black Pomfret / Chanduva</h4>
+        <p class="today-card-desc">Delicate, buttery-textured whole black pomfret steaks, prized for coastal fish curries, tandoori whole roasts, and pan-searing.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('black-pomfret-chanduva')" aria-label="Add Black Pomfret / Chanduva, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="crabs" data-product-id="blue-crab-peetha">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Crab-blue.jpg" onerror="this.onerror=null; this.src='/assets/images/sunday-seafood-plate.png';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Blue Crab / Peetha</h4>
+        <p class="today-card-desc">Freshly sourced blue crabs with sweet, succulent meat, perfect for spicy Chettinad crab masala, pepper roast, and soups.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('blue-crab-peetha')" aria-label="Add Blue Crab / Peetha, 300 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+      <article class="today-card" data-menu-category="chicken" data-product-id="chicken-boneless">
+        <div class="today-card-img"><img src="https://elitenonveg.com/WhatsApp-Image/Chicken-Boneless.jpg" onerror="this.onerror=null; this.src='/assets/images/hero-chicken.png';" alt="" loading="lazy" decoding="async"></div>
+        <h4 class="today-card-title">Chicken Boneless</h4>
+        <p class="today-card-desc">Lean, tender skinless chicken breast &amp; thigh cubes, ready for tikka skewers, stir-fries, salads, and quick weeknight meals.</p>
+        <div class="today-card-footer">
+          <span class="today-price product-price"><span class="product-price-current"></span></span>
+          <button type="button" class="today-add-btn" onclick="addProductToCart('chicken-boneless')" aria-label="Add Chicken Boneless, 500 g, to cart"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add To Cart</button>
+        </div>
+      </article>
+    </div>
+
+  </section>
+
+  <section class="best-selling-section" id="best-selling" data-cms-key="best_sellers">
+    <div class="best-selling-header">
+      <h2 class="section-title-bold store-section-title" data-cms-title>Best Selling</h2>
+      <!-- Carousel Arrow Controls -->
+      <div class="arrow-nav-group">
+        <button class="arrow-circle-btn" onclick="scrollBestSelling(-1)" aria-label="Previous"><i
+            class="fa-solid fa-chevron-left"></i></button>
+        <button class="arrow-circle-btn" onclick="scrollBestSelling(1)" aria-label="Next"><i
+            class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <!-- Two-row pages populated from the product catalog -->
+    <div class="best-selling-grid" id="bestSellingRow">
+    </div>
+  </section>
+
+  </div>
+
+  <!-- ========================================================
+       SECTION 6: SPECIAL OFFERS & COMBOS (Promo Banner 4-Grid)
+       ======================================================== -->
+  <section class="promo-grid-section container-fluid" id="special-offers-combos" data-cms-key="special_offers" aria-labelledby="special-offers-heading">
+    <div class="promo-section-header">
+      <div>
+        <span class="promo-section-kicker"><i class="fa-solid fa-tags" aria-hidden="true"></i> <span data-cms-badge>Exclusive Hyderabad Deals</span></span>
+        <h2 class="store-section-title" id="special-offers-heading" data-cms-title>Special Offers &amp; Combos</h2>
+      </div>
+      <a class="promo-section-link" href="/offers" data-cms-cta>View All Offers <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="promo-container">
+
+      <!-- Promo 1: Seafood plate over the Sunday special background -->
+      <div class="promo-card promo-teal" data-banner-category="seafood" style="cursor:pointer;">
+        <img class="promo-seafood-platter" src="/assets/images/sunday-seafood-plate.png?v=3" alt="Mackerel fish, lobster, prawns and blue crabs on a white plate" loading="lazy" decoding="async">
+
+        <div class="promo-content">
+          <span class="promo-teal-eyebrow">FRESH COASTAL CATCH</span>
+          <h3 class="promo-title">PREMIUM SEAFOOD</h3>
+          <span class="promo-tag">EVERY SUNDAY SPECIAL</span>
+          <p class="promo-teal-sub">Sea Fish &bull; Jumbo Prawns &bull; Blue Crabs &bull; Lobsters</p>
+          <a class="c-button c-button--gooey" href="/shop/seafood">Order Now
+            <div class="c-button__blobs">
+              <div></div>
+              <div></div>
+              <div></div>
+            </div>
+          </a>
+          <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: block; height: 0; width: 0;">
+            <defs>
+              <filter id="goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo"></feColorMatrix>
+                <feBlend in="SourceGraphic" in2="goo"></feBlend>
+              </filter>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Promo 2: Red Card (Today Special Tender Mutton) -->
+      <div class="promo-card promo-red" data-banner-category="mutton" style="cursor:pointer;">
+        <img class="promo-mutton-cutout" src="/assets/images/tender-mutton-cutout.png" alt="Raw mutton chops with herbs and spices" loading="lazy" decoding="async">
+        <div class="promo-content">
+          <span class="promo-tag">TODAY SPECIAL</span>
+          <h3 class="promo-title">TENDER MUTTON</h3>
+          <span class="promo-discount-text">40% OFF</span>
+          <a class="c-button c-button--gooey" href="/shop/mutton">Order
+            Now
+            <div class="c-button__blobs"><div></div><div></div><div></div></div>
+          </a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+          alt="Tender grilled mutton cuts" class="promo-img promo-fork-img" loading="lazy" decoding="async">
+      </div>
+
+      <!-- Promo 3: Dark Card (Weekend Chicken Boneless & Cuts) -->
+      <div class="promo-card promo-dark" data-banner-category="chicken" style="cursor:pointer;">
+        <div class="promo-content">
+          <span class="promo-tag promo-tag-yellow">WEEKEND SPECIAL</span>
+          <h3 class="promo-title">CHICKEN BONELESS &amp; CUTS</h3>
+          <a class="c-button c-button--gooey" href="/shop/chicken">Order
+            Now
+            <div class="c-button__blobs"><div></div><div></div><div></div></div>
+          </a>
+        </div>
+        <img src="/assets/images/raw-chicken-board.png" alt="Raw chicken pieces on a wooden board" class="promo-img" loading="lazy" decoding="async">
+      </div>
+
+      <!-- Promo 4: Wide Panoramic Banner (35% Offer) -->
+      <div class="promo-card promo-wide" data-banner-category="combos" style="cursor:pointer;">
+        <img class="promo-wide-products" src="/assets/images/promo-products-cutouts.png" alt="Marinated chicken, assorted pickles, and fresh eggs" loading="lazy" decoding="async">
+        <div class="promo-wide-left">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=500&amp;q=85"
+            alt="Grilled family meat platter" class="promo-wide-thumb" loading="lazy" decoding="async">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            alt="Grilled family meat platter" class="promo-wide-hero" loading="lazy" decoding="async">
+        </div>
+        <div class="promo-wide-right">
+          <span class="promo-tag">FOR LIMITED TIME ONLY</span>
+          <h2 class="promo-big-offer">35% Offer</h2>
+          <a class="c-button c-button--gooey" href="/shop/combos">Order
+            Now
+            <div class="c-button__blobs"><div></div><div></div><div></div></div>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Shared SVG Icon Sprite for Ready-to-Cook & Homemade Pickles Showcases -->
+  <svg width="0" height="0" class="seller-showcase-icons" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="seller-cart-outline" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 3h3l2.4 12a1 1 0 0 0 1 .8h10.2a1 1 0 0 0 1-.8L22 6H5.6"/>
+        <circle cx="9" cy="20" r="1.4"/>
+        <circle cx="18" cy="20" r="1.4"/>
+      </g>
+    </defs>
+  </svg>
+
+  <!-- ========================================================
+       SECTION 7 & 8: UNIFIED 6-TAB CATEGORY SHOWCASE
+       (Ready-to-Cook • Homemade Pickles • Seafood • Freshwater Fish • Chicken • Mutton)
+       ======================================================== -->
+  <section class="seller-showcase seller-showcase-tabbed" id="ready-to-cook-pickles" data-cms-key="ready_to_cook" aria-labelledby="seller-showcase-title">
+    <div class="seller-showcase-content">
+      <div class="product-carousel-header showcase-tabbed-header">
+        <div class="showcase-tabs-bar" role="tablist" aria-label="Browse curated fresh categories">
+          <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-showcase-tab="ready-to-cook" data-view-all="/shop/starters" onclick="switchShowcaseTab('ready-to-cook')">
+            <i class="fa-solid fa-fire-burner" aria-hidden="true"></i>
+            <span>Ready-to-Cook</span>
+          </button>
+          <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-showcase-tab="homemade-pickles" data-view-all="/shop/pickles" onclick="switchShowcaseTab('homemade-pickles')">
+            <i class="fa-solid fa-jar" aria-hidden="true"></i>
+            <span>Homemade Pickles</span>
+          </button>
+          <button type="button" class="showcase-tab-btn is-active" role="tab" aria-selected="true" data-showcase-tab="seafood" data-view-all="/shop/seafood" onclick="switchShowcaseTab('seafood')">
+            <i class="fa-solid fa-shrimp" aria-hidden="true"></i>
+            <span>Seafood</span>
+          </button>
+          <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-showcase-tab="freshwater-fish" data-view-all="/shop/freshwater" onclick="switchShowcaseTab('freshwater-fish')">
+            <i class="fa-solid fa-fish-fins" aria-hidden="true"></i>
+            <span>Freshwater Fish</span>
+          </button>
+          <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-showcase-tab="chicken" data-view-all="/shop/chicken" onclick="switchShowcaseTab('chicken')">
+            <i class="fa-solid fa-drumstick-bite" aria-hidden="true"></i>
+            <span>Chicken</span>
+          </button>
+          <button type="button" class="showcase-tab-btn" role="tab" aria-selected="false" data-showcase-tab="mutton" data-view-all="/shop/mutton" onclick="switchShowcaseTab('mutton')">
+            <i class="fa-solid fa-bone" aria-hidden="true"></i>
+            <span>Mutton</span>
+          </button>
+        </div>
+
+        <h2 class="sr-only" id="seller-showcase-title">Ready-to-Cook, Homemade Pickles, Seafood, Freshwater Fish, Chicken &amp; Mutton</h2>
+
+        <div class="product-carousel-controls">
+          <a class="showcase-view-all-link" id="showcaseViewAllLink" href="/shop/seafood">View All <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <button type="button" class="product-carousel-arrow" onclick="scrollSellerShowcase(-1)" aria-label="Previous product"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+          <button type="button" class="product-carousel-arrow" onclick="scrollSellerShowcase(1)" aria-label="Next product"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <!-- TAB 1: READY-TO-COOK -->
+      <div class="seller-showcase-grid" id="seller-showcase-slides" role="tabpanel" data-showcase-panel="ready-to-cook" hidden>
+        <article class="seller-showcase-card" data-product-id="p16" data-product-badges="Chef Marinated">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-chicken-tikka.jpg" alt="Chicken Tikka" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Chicken Tikka</h3><p>Juicy boneless chicken cubes in chef-crafted Hyderabadi spiced tikka marinade.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Chicken Tikka</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p16')" aria-label='Add Chicken Tikka to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="p10" data-product-badges="New">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-crispy-chicken-tenders.jpg" alt="Crispy Chicken Tenders" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Crispy Chicken Tenders</h3><p>Panko-breaded chicken breast strips with chef's herbs, ready in 4 minutes.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Crispy Chicken Tenders</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p10')" aria-label='Add Crispy Chicken Tenders to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="malai-chicken-tikka-rtc" data-product-badges="Bestseller">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-malai-chicken-tikka.jpg" alt="Malai Chicken Tikka" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Malai Chicken Tikka</h3><p>Tender chicken marinated in velvety cream, cashew &amp; royal cardamom spices.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Malai Chicken Tikka</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('malai-chicken-tikka-rtc')" aria-label='Add Malai Chicken Tikka to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="hariyali-chicken-tikka-rtc" data-product-badges="Fresh Herb">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-hariyali-chicken-tikka.jpg" alt="Hariyali Chicken Tikka" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Hariyali Chicken Tikka</h3><p>Boneless chicken coated in fresh mint, coriander &amp; green chilli marinade.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Hariyali Chicken Tikka</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('hariyali-chicken-tikka-rtc')" aria-label='Add Hariyali Chicken Tikka to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 2: HOMEMADE PICKLES -->
+      <div class="seller-showcase-grid" id="homemade-pickles-slides" role="tabpanel" data-showcase-panel="homemade-pickles" hidden>
+        <article class="seller-showcase-card" data-product-id="p14" data-product-badges="Small Batch">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-chicken-pickle.jpg" alt="Chicken Pickle" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Chicken Pickle</h3><p>Authentic Andhra boneless chicken pieces slow-cooked in spiced chilli oil.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Chicken Pickle</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p14')" aria-label='Add Chicken Pickle to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="p11" data-product-badges="Top Seller">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-hyderabadi-boneless-mutton-pickle.jpg" alt="Hyderabadi Boneless Mutton Pickle" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Hyderabadi Boneless Mutton Pickle</h3><p>Tender boneless goat preserved in cold-pressed gingelly oil &amp; Guntur spices.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Hyderabadi Boneless Mutton Pickle</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p11')" aria-label='Add Hyderabadi Boneless Mutton Pickle to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="p15" data-product-badges="Coastal Special">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-prawn-pickle.jpg" alt="Prawn Pickle" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Prawn Pickle</h3><p>Plump coastal prawns fried crisp and aged in fiery garlic-ginger masala.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Prawn Pickle</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p15')" aria-label='Add Prawn Pickle to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="coastal-vanjaram-fish-pickle" data-product-badges="Homemade">
+          <div class="seller-showcase-photo"><img src="/assets/images/showcase-fish-pickle.jpg" alt="Fish Pickle" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Fish Pickle</h3><p>Firm coastal Vanjaram fish pieces infused in tangy homemade red chilli pickle.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Fish Pickle</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('coastal-vanjaram-fish-pickle')" aria-label='Add Fish Pickle to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 3: SEAFOOD -->
+      <div class="seller-showcase-grid is-active-panel" id="seafood-slides" role="tabpanel" data-showcase-panel="seafood">
+        <article class="seller-showcase-card" data-product-id="seer-fish-vanjaram-king-fish-steaks" data-product-badges="Coastal Catch">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-sea-food.jpg" alt="Seer Fish / Vanjaram Steaks" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Seer Fish / Vanjaram Steaks</h3><p>Firm, meaty kingfish center steaks cleaned fresh for crispy tawa fry &amp; coastal curries.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Seer Fish / Vanjaram Steaks</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('seer-fish-vanjaram-king-fish-steaks')" aria-label='Add Seer Fish / Vanjaram Steaks to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="big-white-prawns-cleaned-deveined" data-product-badges="Bestseller">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-prawns.jpg" alt="Big White Prawns" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Big White Prawns (Cleaned)</h3><p>Plump, sweet coastal white prawns peeled &amp; deveined for butter garlic toss and prawn masala.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Big White Prawns (Cleaned)</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('big-white-prawns-cleaned-deveined')" aria-label='Add Big White Prawns to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="blue-crab-peetha" data-product-badges="Sea Fresh">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-crabs.jpg" alt="Blue Crab / Peetha" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Blue Crab / Peetha</h3><p>Succulent coastal blue crabs cleaned fresh for fiery Chettinad crab masala and pepper roast.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Blue Crab / Peetha</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('blue-crab-peetha')" aria-label='Add Blue Crab / Peetha to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="black-pomfret-chanduva" data-product-badges="Premium">
+          <div class="seller-showcase-photo"><img src="/assets/images/hero-black-fish.png" alt="Black Pomfret / Chanduva" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Black Pomfret / Chanduva</h3><p>Buttery-textured coastal black pomfret steaks prized for tandoori whole roasts &amp; curry.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Black Pomfret / Chanduva</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('black-pomfret-chanduva')" aria-label='Add Black Pomfret / Chanduva to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="mixed-coastal-seafood-platter-pack" data-product-badges="Value Pack">
+          <div class="seller-showcase-photo"><img src="/assets/images/crabs-banner.jpg" alt="Mixed Coastal Seafood Platter" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Mixed Coastal Seafood Platter</h3><p>Curated family pack of sea fish, jumbo prawns &amp; blue crabs cleaned and ready to cook.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Mixed Coastal Seafood Platter</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('mixed-coastal-seafood-platter-pack')" aria-label='Add Mixed Coastal Seafood Platter to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 4: FRESHWATER FISH -->
+      <div class="seller-showcase-grid" id="freshwater-fish-slides" role="tabpanel" data-showcase-panel="freshwater-fish" hidden>
+        <article class="seller-showcase-card" data-product-id="p5" data-product-badges="Freshwater">
+          <div class="seller-showcase-photo"><img src="/assets/images/live-murrel.jpg" alt="Murrel / Korameenu Steaks" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Murrel / Korameenu Steaks</h3><p>Telangana's favourite freshwater murrel cut into firm, omega-3 rich steaks for spicy pulusu.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Murrel / Korameenu Steaks</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p5')" aria-label='Add Murrel / Korameenu Steaks to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="freshwater-rohu-fish-cuts" data-product-badges="Fresh Cut">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-fresh-water-fish.jpg" alt="Freshwater Rohu Fish Cuts" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Freshwater Rohu Fish Cuts</h3><p>Daily river-sourced Rohu Bengali &amp; curry cuts, descaled and chilled at 0–4°C.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Freshwater Rohu Fish Cuts</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('freshwater-rohu-fish-cuts')" aria-label='Add Freshwater Rohu Fish Cuts to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="basa-boneless-fish-fillet" data-product-badges="Boneless">
+          <div class="seller-showcase-photo"><img src="/assets/images/fish-banner.jpg" alt="Basa Boneless Fish Fillet" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Basa Boneless Fish Fillet</h3><p>Soft, zero-bone freshwater basa fillets ideal for crispy fish fingers, grills, and pan-searing.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Basa Boneless Fish Fillet</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('basa-boneless-fish-fillet')" aria-label='Add Basa Boneless Fish Fillet to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="katla-fish-curry-cut" data-product-badges="River Fresh">
+          <div class="seller-showcase-photo"><img src="/assets/images/quality-fish.png" alt="Katla Fish Curry Cut" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Katla Fish Curry Cut</h3><p>Sweet, tender freshwater Katla pieces descaled &amp; sliced evenly for traditional fish curries.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Katla Fish Curry Cut</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('katla-fish-curry-cut')" aria-label='Add Katla Fish Curry Cut to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 5: CHICKEN -->
+      <div class="seller-showcase-grid" id="chicken-slides" role="tabpanel" data-showcase-panel="chicken" hidden>
+        <article class="seller-showcase-card" data-product-id="chicken-biryani-cuts" data-product-badges="Fresh Cut">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-chicken.jpg" alt="Chicken Biryani Cuts" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Chicken Biryani Cuts</h3><p>Juicy bone-in chicken pieces trimmed for aromatic Hyderabadi dum biryani and rich gravies.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Chicken Biryani Cuts</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('chicken-biryani-cuts')" aria-label='Add Chicken Biryani Cuts to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="p2" data-product-badges="High Protein">
+          <div class="seller-showcase-photo"><img src="/assets/images/boneless-banner.jpg" alt="Chicken Boneless Breast" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Chicken Boneless Breast</h3><p>100% lean, skinless trimmed chicken breast fillets ideal for grills, tikkas &amp; fitness meals.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Chicken Boneless Breast</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p2')" aria-label='Add Chicken Boneless Breast to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="p13" data-product-badges="Daily Fresh">
+          <div class="seller-showcase-photo"><img src="/assets/images/chicken-banner.jpg" alt="Chicken Curry Cut (Skinless)" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Chicken Curry Cut (Skinless)</h3><p>Balanced bone-in breast and thigh pieces freshly cut after order for homestyle curries.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Chicken Curry Cut (Skinless)</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p13')" aria-label='Add Chicken Curry Cut to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="country-chicken-natu-kodi-curry-cut" data-product-badges="Farm Raised">
+          <div class="seller-showcase-photo"><img src="/assets/images/raw-chicken-board.png" alt="Country Chicken / Natu Kodi" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Country Chicken (Natu Kodi)</h3><p>Authentic free-range country fowl with dense, flavorful meat ideal for spicy Telangana pulusu.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Country Chicken (Natu Kodi)</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('country-chicken-natu-kodi-curry-cut')" aria-label='Add Country Chicken to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 6: MUTTON -->
+      <div class="seller-showcase-grid" id="mutton-slides" role="tabpanel" data-showcase-panel="mutton" hidden>
+        <article class="seller-showcase-card" data-product-id="p1" data-product-badges="Top Seller">
+          <div class="seller-showcase-photo"><img src="/assets/images/explore-mutton.jpg" alt="Mutton Biryani &amp; Curry Cuts" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Mutton Biryani &amp; Curry Cuts</h3><p>Tender, marbled young goat meat hand-trimmed for authentic dum biryani and slow kormas.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Mutton Biryani &amp; Curry Cuts</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('p1')" aria-label='Add Mutton Biryani &amp; Curry Cuts to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="mutton-chops-ribs-chaap" data-product-badges="Chef Pick">
+          <div class="seller-showcase-photo"><img src="/assets/images/quality-mutton.jpg" alt="Mutton Chops &amp; Ribs" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Mutton Chops &amp; Ribs (Chaap)</h3><p>Rich, juicy bone-in goat rib chops cut evenly for smoky tandoori chaap and spicy masala fry.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Mutton Chops &amp; Ribs (Chaap)</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('mutton-chops-ribs-chaap')" aria-label='Add Mutton Chops &amp; Ribs to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="goat-curry-cut-rich-bone-in" data-product-badges="Halal Fresh">
+          <div class="seller-showcase-photo"><img src="/assets/images/mutton-banner.jpg" alt="Goat Curry Cut" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Goat Curry Cut (Rich Bone-In)</h3><p>Classic bone-in shoulder and leg goat cuts packed with natural flavor for slow-simmered curries.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Goat Curry Cut (Rich Bone-In)</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('goat-curry-cut-rich-bone-in')" aria-label='Add Goat Curry Cut to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+        <article class="seller-showcase-card" data-product-id="mutton-boneless" data-product-badges="Premium">
+          <div class="seller-showcase-photo"><img src="/assets/images/hero-mutton.png" alt="Mutton Boneless Cubes" loading="lazy" decoding="async"></div>
+          <div class="seller-showcase-info"><h3>Mutton Boneless Cubes</h3><p>100% boneless, hand-trimmed tender goat cubes that melt in kebabs, pepper fry &amp; Mughlai gravies.</p><span class='product-price'><span class='product-price-current'></span></span></div>
+          <div class="seller-showcase-overlay">
+            <div><span class="seller-showcase-overlay-name" aria-hidden="true">Mutton Boneless Cubes</span><span class='product-price'><span class='product-price-current'></span></span></div>
+            <button type='button' onclick="addProductToCart('mutton-boneless')" aria-label='Add Mutton Boneless Cubes to cart'>
+              <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#seller-cart-outline"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLOT:RECOMMENDED_FOR_YOU -->
+
+  <div class="store-info-band">
+  <!-- ========================================================
+       SECTION 10: WHY CHOOSE ELITE NONVEG
+       ======================================================== -->
+  <section class="why-choose-section" id="about" data-cms-key="why_choose_elite" aria-labelledby="why-choose-heading">
+    <h2 class="why-section-heading store-section-title" id="why-choose-heading" data-cms-title>Why Choose Elite Non-Veg?</h2>
+    <div class="why-business-layout">
+      <div class="why-quality-panel">
+        <span class="why-section-kicker" data-cms-badge>FRESHNESS YOU CAN TRUST</span>
+        <p class="why-quality-intro">We prepare fresh cuts to order and keep them chilled from preparation to your doorstep.</p>
+        <div class="why-quality-content">
+          <ul class="why-quality-points">
+            <li>
+              <span><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
+              <div><strong>Pay only for the meat you eat</strong></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+              <div><strong>Raised without antibiotics or hormones</strong></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-check" aria-hidden="true"></i></span>
+              <div><strong>Fresh, tender and halal</strong><small>We prepare your chosen cut after you order.</small></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-ban" aria-hidden="true"></i></span>
+              <div><strong>No artificial preservatives or flavours</strong><small>We don’t use chlorine or nitrites to extend shelf life, add weight or mask odours.</small></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-warehouse" aria-hidden="true"></i></span>
+              <div><strong>Well-maintained slaughterhouses</strong></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+              <div><strong>Carefully selected breeds</strong><small>We select breeds for flavour and tenderness.</small></div>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></span>
+              <div><strong>Strict quality checks</strong><small>We discard any product that falls short of our standards.</small></div>
+            </li>
+          </ul>
+          <div class="why-quality-gallery" role="region" aria-label="Product categories" aria-roledescription="carousel">
+            <div class="why-quality-slides" id="quality-slides" tabindex="0" role="group" aria-label="Swipe or use the arrow keys to browse">
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=chicken"><img src="/assets/images/chicken-fresh-poster.jpg?v=2" alt="Order fresh chicken. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=fish"><img src="/assets/images/fish-fresh-poster.jpg?v=2" alt="Order fresh fish. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=mutton"><img src="/assets/images/mutton-fresh-poster.jpg?v=2" alt="Order fresh mutton. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=prawns"><img src="/assets/images/prawns-fresh-poster.jpg?v=2" alt="Order fresh prawns. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=ready-to-cook"><img src="/assets/images/ready-to-cook-fresh-poster.jpg?v=2" alt="Order ready-to-cook. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+              <figure class="why-quality-image why-chicken-poster">
+                <a href="/?category=pickles"><img src="/assets/images/pickles-fresh-poster.jpg?v=2" alt="Order non-veg pickles. Freshly prepared. Never frozen." loading="lazy" decoding="async"></a>
+              </figure>
+            </div>
+            <div class="why-quality-pagination" role="group" aria-label="Choose a category photo">
+              <button type="button" aria-controls="quality-slides" aria-label="Show Chicken" aria-current="true"></button>
+              <button type="button" aria-controls="quality-slides" aria-label="Show Fresh Fish"></button>
+              <button type="button" aria-controls="quality-slides" aria-label="Show Mutton"></button>
+              <button type="button" aria-controls="quality-slides" aria-label="Show Prawns"></button>
+              <button type="button" aria-controls="quality-slides" aria-label="Show Ready-to-Cook"></button>
+              <button type="button" aria-controls="quality-slides" aria-label="Show Non-Veg Pickles"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="why-order-panel" aria-label="Ordering and delivery information">
+        <article class="why-order-card why-tracking-card">
+          <div class="why-track-layout">
+            <div>
+              <span class="why-order-icon"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i></span>
+              <span class="why-order-kicker">ORDER UPDATES</span>
+              <h3>Track your order</h3>
+              <p>Visit your Elite Non-Veg account to view your orders and check their status.</p>
+            </div>
+            <img src="/assets/images/order-tracking-map.png" alt="" width="188" height="265" loading="lazy" decoding="async">
+          </div>
+          <a class="why-track-link" href="/orders" onclick="event.preventDefault(); window.EliteWebsiteUI?.openOrderTracking?.();">
+            Check order status <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </article>
+        <article class="why-order-card why-delivery-card">
+          <span class="why-order-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></span>
+          <span class="why-order-kicker">SEAFOOD PRE-BOOKING</span>
+          <h3>Book before 10:00 PM daily</h3>
+          <p>Order fresh fish, prawns, crab &amp; seafood before 10:00 PM. Available stock is accepted instantly; otherwise held for confirmation.</p>
+          <ul class="why-delivery-slots">
+            <li><strong>Daily Cutoff</strong> <span>Before 10:00 PM</span></li>
+            <li><strong>Tomorrow Morning</strong> <span>8:00 AM – 12:00 PM</span></li>
+          </ul>
+        </article>
+        <article class="why-order-card">
+          <span class="why-order-icon"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i></span>
+          <span class="why-order-kicker">ALL OTHER PRODUCTS</span>
+          <h3>Same-day delivery</h3>
+          <p>Get your order at your Hyderabad doorstep within <strong>180 minutes (3 hours)</strong> of placing it.</p>
+        </article>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Value Trust Ribbon (Preserved inside Why Choose Elite Nonveg) -->
+  <section class="trust-ribbon-section" id="fresh-healthy-always" data-cms-key="trust_ribbon">
+    <div class="trust-container">
+      <h2 class="trust-heading store-section-title" data-cms-title>Fresh and Healthy. Always.</h2>
+
+      <div class="trust-row">
+        <!-- Feature 1 -->
+        <div class="trust-col">
+          <div class="trust-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+          <span class="trust-title">100% Farm Fresh</span>
+          <span class="trust-sub">Direct biosecure sourcing</span>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="trust-col">
+          <div class="trust-icon-wrap"><i class="fa-solid fa-ban"></i></div>
+          <span class="trust-title">No Antibiotic Residue</span>
+          <span class="trust-sub">Zero hormones or formalin</span>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="trust-col">
+          <div class="trust-icon-wrap"><i class="fa-solid fa-box-open"></i></div>
+          <span class="trust-title">Hygienic Vacuum Pack</span>
+          <span class="trust-sub">Chilled 0°C - 4°C freshness</span>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="trust-col">
+          <div class="trust-icon-wrap"><i class="fa-solid fa-clock"></i></div>
+          <span class="trust-title">Fresh Cut After Order</span>
+          <span class="trust-sub">Never pre-cut or frozen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       SECTION 11: HOW TO ORDER
+       ======================================================== -->
+  <section class="order-guide" id="how-to-order" data-cms-key="order_steps" aria-labelledby="order-guide-title">
+    <div class="order-guide-header">
+      <h2 class="store-section-title" id="order-guide-title" data-cms-title>How to Order</h2>
+
+    </div>
+    <ol class="order-guide-steps">
+      <li>
+        <span class="order-guide-art" aria-hidden="true"></span>
+        <div><h3>Choose your items</h3><p>Select your cuts and quantity, then add them to your cart.</p></div>
+      </li>
+      <li>
+        <span class="order-guide-art" aria-hidden="true"></span>
+        <div><h3>Place your order</h3><p>Enter your Hyderabad address and confirm. For seafood, pre-book a delivery slot.</p></div>
+      </li>
+      <li>
+        <span class="order-guide-art" aria-hidden="true"></span>
+        <div><h3>We prepare and pack</h3><p>We cut fresh meat to your preference and pack your order for delivery.</p></div>
+      </li>
+      <li>
+        <span class="order-guide-art" aria-hidden="true"></span>
+        <div><h3>Out for delivery</h3><p>Seafood arrives in your booked slot. Other products arrive within 180 minutes.</p></div>
+      </li>
+      <li>
+        <span class="order-guide-art" aria-hidden="true"></span>
+        <div><h3>Receive your order</h3><p>Collect your pack at the door and check the items against your order.</p></div>
+      </li>
+    </ol>
+    <div class="order-guide-action"><a href="#categories">Explore categories <span aria-hidden="true">→</span></a></div>
+  </section>
+  </div>
+
+  <!-- SLOT:BEFORE_MEMBERSHIP_APP -->
+  <!-- ========================================================
+       SECTION 13 & 14: HYDERABAD DELIVERY COVERAGE & JOIN OUR DELIVERY TEAM
+       ======================================================== -->
+  <div class="store-info-band delivery-above-app-band">
+    <div class="delivery-section">
+      <div class="delivery-banner">
+        <section class="delivery-coverage-panel" id="delivery-coverage" data-cms-key="hyderabad_delivery_coverage" aria-labelledby="delivery-coverage-title">
+          <h2 class="store-section-title" id="delivery-coverage-title" data-cms-title>Do We Deliver to Your Area?</h2>
+          <p data-cms-subtitle>Enter your Hyderabad PIN code to check your delivery zone.</p>
+          <div class="delivery-coverage-actions">
+            <button type="button" class="btn-red delivery-coverage-button uiverse-btn" data-cms-cta onclick="openLocationModal()">Check Your PIN Code <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <img class="delivery-coverage-map" src="/assets/images/delivery-coverage-phone.png" alt="" width="880" height="451" loading="lazy" decoding="async">
+          </div>
+        </section>
+        <section class="delivery-partner-panel" id="delivery-partners" data-cms-key="join_delivery_team" aria-labelledby="partner-title">
+          <div>
+            <h2 class="store-section-title partner-title" id="partner-title" data-cms-title>Join Our Delivery Team</h2>
+            <p class="partner-sub-text" data-cms-subtitle>Deliver with <strong class="partner-brand-highlight">Elite Nonveg</strong> <span class="partner-location">in <strong class="partner-location-highlight">Hyderabad</strong></span></p>
+            <button type="button" class="btn-partner-join uiverse-btn uiverse-btn-white" data-cms-cta onclick="openPartnerModal()">Join Us</button>
+          </div>
+          <img src="/assets/images/delivery-partner-ather-rizta.png" alt="Elite Nonveg delivery rider on a mint-and-white Ather Rizta with a branded delivery bag" class="partner-scooter-img" width="900" height="600" loading="lazy" decoding="async">
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <section class="app-download-section" id="download-app" data-cms-key="mobile_app_promo" aria-labelledby="app-download-title">
+    <div class="app-download-banner app-showcase-pro" data-app-tab="shop">
+      <!-- Subtle atmospheric glow orbs -->
+      <span class="app-glow-orb app-glow-orb--red" aria-hidden="true"></span>
+      <span class="app-glow-orb app-glow-orb--blue" aria-hidden="true"></span>
+
+      <div class="app-download-copy">
+        <div class="app-eyebrow-row">
+          <span class="app-live-badge" data-cms-badge>ELITE MOBILE EXPERIENCE</span>
+          <span class="app-rating-pill"><i class="fa-solid fa-star"></i> 4.9 Hyderabad</span>
+        </div>
+
+        <h2 class="store-section-title app-pro-title" id="app-download-title" data-cms-title>
+          Get the <span>Elite Nonveg</span> App
+        </h2>
+        <p class="app-pro-desc" data-cms-subtitle>
+          Order fresh farm cuts in 3 taps, pre-book Sunday coastal seafood, and watch your rider live on the Hyderabad map.
+        </p>
+
+        <!-- Interactive Install & Store Platform CTAs -->
+        <div class="app-cta-cluster">
+          <button type="button" class="app-install-primary-btn" id="appSectionPwaBtn">
+            <span class="app-install-icon"><i class="fa-solid fa-download" aria-hidden="true"></i></span>
+            <span class="app-install-text">
+              <small>INSTANT WEB APP</small>
+              <strong>Install Elite App</strong>
+            </span>
+            <i class="fa-solid fa-arrow-right app-install-arrow" aria-hidden="true"></i>
+          </button>
+
+          <div class="app-store-badges" aria-label="App platforms">
+            <button type="button" class="app-store-badge app-store-btn-pro" data-store-platform="App Store">
+              <i class="fa-brands fa-apple" aria-hidden="true"></i>
+              <span><small>Coming on</small><strong>App Store</strong></span>
+            </button>
+            <button type="button" class="app-store-badge app-store-btn-pro" data-store-platform="Google Play">
+              <i class="fa-brands fa-google-play" aria-hidden="true"></i>
+              <span><small>Coming on</small><strong>Google Play</strong></span>
+            </button>
+          </div>
+        </div>
+
+        <p class="app-download-status" id="appDownloadFeedback" aria-live="polite"></p>
+      </div>
+
+      <!-- Interactive 3D Floating Dual-Phone Stage -->
+      <div class="app-phone-stage">
+        <!-- Floating Live Notification Pill -->
+        <div class="app-float-notif app-float-notif--top" aria-hidden="true">
+          <span class="app-notif-icon"><i class="fa-solid fa-temperature-low"></i></span>
+          <span><strong>Freshly Cut &amp; Packed</strong><small>Chilled 0&ndash;4&deg;C &bull; Ready</small></span>
+        </div>
+
+        <div class="app-phone-preview app-phone-preview-pro">
+          <!-- Phone 1: Express Shop & Loyalty Preview (Interactive!) -->
+          <div class="app-phone app-phone-shop is-front" data-phone-role="shop">
+            <div class="app-phone-camera"></div>
+            <div class="app-phone-shop-header">
+              <i class="fa-solid fa-bars"></i>
+              <img src="/assets/images/elite-logo.png" alt="Elite Nonveg" width="350" height="245" loading="lazy" decoding="async">
+              <span class="app-phone-cart-chip"><i class="fa-solid fa-basket-shopping"></i><b id="appMockCartCount">2</b></span>
+            </div>
+
+            <!-- View A: Express Shop Screen -->
+            <div class="app-phone-screen-view app-screen-shop">
+              <div class="app-phone-search"><i class="fa-solid fa-magnifying-glass"></i> Search chicken, prawns...</div>
+              <div class="app-phone-products">
+                <div class="app-mock-item">
+                  <img src="/assets/images/hero-chicken.png" alt="Chicken" loading="lazy" decoding="async">
+                  <div class="app-mock-item-info">
+                    <span>Chicken Curry Cut</span>
+                    <b data-price-of="p13"></b>
+                  </div>
+                  <button type="button" class="app-mock-add" aria-label="Preview add Chicken">+</button>
+                </div>
+                <div class="app-mock-item">
+                  <img src="/assets/images/quality-fish.png" alt="Fish" loading="lazy" decoding="async">
+                  <div class="app-mock-item-info">
+                    <span>Fresh Sea Fish</span>
+                    <b data-price-of="seer-fish-vanjaram-king-fish-steaks"></b>
+                  </div>
+                  <button type="button" class="app-mock-add" aria-label="Preview add Fish">+</button>
+                </div>
+                <div class="app-mock-item">
+                  <img src="/assets/images/quality-prawns.jpg" alt="Prawns" loading="lazy" decoding="async">
+                  <div class="app-mock-item-info">
+                    <span>Jumbo Prawns</span>
+                    <b data-price-of="jumbo-tiger-prawns-shell-on-deveined"></b>
+                  </div>
+                  <button type="button" class="app-mock-add" aria-label="Preview add Prawns">+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- View B: Elite Loyalty & Coupon Screen (Revealed on "Wallet & 20% OFF" tab!) -->
+            <div class="app-phone-screen-view app-screen-rewards">
+              <div class="app-mock-wallet-card">
+                <small><i class="fa-solid fa-crown"></i> ELITE WALLET</small>
+                <strong>&#8377;250.00</strong>
+                <span>Instant Cashback Ready</span>
+              </div>
+              <div class="app-mock-coupon-box">
+                <div>
+                  <small>APP EXCLUSIVE</small>
+                  <strong>20% OFF First Order</strong>
+                </div>
+                <button type="button" class="app-mock-copy-btn" data-copy-code="NEW20">NEW20</button>
+              </div>
+              <div class="app-mock-perk-pill"><i class="fa-solid fa-circle-check"></i> Zero Delivery Fee on Prime</div>
+            </div>
+          </div>
+
+          <!-- Phone 2: Live Hyderabad GPS Rider Tracking Preview -->
+          <div class="app-phone app-phone-tracking" data-phone-role="track">
+            <div class="app-phone-camera"></div>
+            <div class="app-phone-tracking-header">
+              <img src="/assets/images/elite-logo.png" alt="Elite Nonveg" width="350" height="245" loading="lazy" decoding="async">
+              <strong>Live Track</strong>
+            </div>
+            <div class="app-phone-location"><i class="fa-solid fa-location-dot"></i> Hyderabad &bull; 22 min</div>
+            <div class="app-phone-map app-phone-map-live">
+              <!-- Animated SVG Route + Moving Rider Dot -->
+              <svg class="app-live-route-svg" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg">
+                <path id="appMockRoute" d="M 24 96 C 54 90, 62 56, 98 54 C 126 52, 134 26, 156 22" fill="none" stroke="#0d263a" stroke-width="3.5" stroke-dasharray="5 4" stroke-linecap="round"/>
+                <circle cx="24" cy="96" r="5" fill="#0d263a" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="156" cy="22" r="6" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+                <g>
+                  <animateMotion dur="5.2s" repeatCount="indefinite" path="M 24 96 C 54 90, 62 56, 98 54 C 126 52, 134 26, 156 22"/>
+                  <circle r="11" fill="#D32323" fill-opacity="0.22"/>
+                  <circle r="6" fill="#D32323" stroke="#ffffff" stroke-width="2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="app-phone-order-status">
+              <span class="app-status-pulse"></span>
+              <span>Rider on the way</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Bottom ETA Pill -->
+        <div class="app-float-notif app-float-notif--bottom" aria-hidden="true">
+          <span class="app-notif-icon app-notif-icon--green"><i class="fa-solid fa-motorcycle"></i></span>
+          <span><strong>Live Rider ETA</strong><small>Hyderabad &bull; 22 Mins</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLOT:BEFORE_FOOTER_REVIEWS -->
+  <div class="store-info-band reviews-footer-band">
+  <!-- ========================================================
+       CUSTOMER REVIEWS (DIRECTLY ABOVE FOOTER)
+       ======================================================== -->
+  <section class="testimonials-section" id="testimonials" data-cms-key="customer_reviews" aria-labelledby="testimonials-title">
+    <div class="testi-header">
+      <h2 class="testi-title store-section-title" id="testimonials-title" data-cms-title>Customer Reviews</h2>
+    </div>
+
+    <div class="testimonials-slider" id="testimonial-slides" role="group" aria-label="Sample testimonial cards" tabindex="0">
+      <!-- Testimonial 1 -->
+      <div class="testi-card">
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80"
+            alt="" class="testi-avatar" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <strong>Mirza Baig</strong>
+            <span>Jubilee Hills, Hyderabad</span>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The mutton biryani cuts are exceptionally tender. Zero blood residue, completely fresh
+          and the curry came out heavenly!</p></blockquote>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testi-card">
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=240&q=80"
+            alt="" class="testi-avatar" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <strong>Sunitha Reddy</strong>
+            <span>Gachibowli, Hyderabad</span>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>We ordered 5kg Seer fish and Jumbo Prawns for our family gathering. Cleaned, sliced and
+          packed in ice cold vacuum bags. Outstanding!</p></blockquote>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testi-card">
+        <div class="testi-user">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=240&q=80"
+            alt="" class="testi-avatar" width="120" height="120" loading="lazy" decoding="async">
+          <div>
+            <strong>Farhan Ahmed</strong>
+            <span>Banjara Hills, Hyderabad</span>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The pre-order next-day 8am delivery is like clockwork. Fresh country chicken and farm
+          eggs right before Sunday breakfast.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-drumstick-bite"></i></span>
+          <div>
+            <strong>Chicken Curry Cut</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The chicken was cut into even pieces for curry, so everything cooked at the same pace.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-fish"></i></span>
+          <div>
+            <strong>Seafood Pre-booking</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>Booking the morning slot made it easy to plan lunch. The fish was cleaned and sliced for frying.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-shrimp"></i></span>
+          <div>
+            <strong>Cleaned Prawns</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The cleaned prawns went straight into the pan. That saved me time when I was making dinner.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-pepper-hot"></i></span>
+          <div>
+            <strong>Ready-to-Cook Tikka</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The marinated tikka made a quick weeknight dinner. I could cook it without mixing a marinade first.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+          <div>
+            <strong>Chicken Pickle</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>The pickle had a good level of heat and went well with plain rice and curd.</p></blockquote>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-user">
+          <span class="testi-avatar testi-avatar-placeholder" aria-hidden="true"><i class="fa-solid fa-motorcycle"></i></span>
+          <div>
+            <strong>Same-Day Delivery</strong>
+            <div class="testi-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+        <blockquote class="testi-quote"><p>I ordered chicken in the afternoon and had it in time to cook dinner that evening.</p></blockquote>
+      </div>
+    </div>
+    <div class="testi-controls" aria-label="Testimonial pages" role="group"></div>
+  </section>
+  </div>
+
+  <!-- ========================================================
+       SECTION 12: SHARED FOOTER
+       ======================================================== -->
+  <footer class="footer-wrapper" id="contact">
+    <div class="footer-main">
+
+      <!-- Top Row: Brand & Newsletter -->
+      <div class="footer-top-row">
+        <div class="footer-brand-col">
+          <a href="/" class="footer-logo">
+            <img src="/assets/images/elite-logo.png" alt="Elite Non-Veg" class="footer-logo-image" loading="lazy" decoding="async">
+          </a>
+          <p class="footer-brand-p"><strong>Elite Non-Veg</strong> Is One Of Best Online Market In Providing Fresh Fish, Chicken, Mutton, Crabs, Prawns Etc, At Reasonable Market Price. All Our Non-Veg Products Are Hygienic At Higher Standards.</p>
+        </div>
+
+        <!-- Newsletter Subscription Box -->
+        <div class="footer-newsletter-col">
+          <h4 class="newsletter-title">Subscribe To Our Newsletter</h4>
+          <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" autocomplete="email" required class="newsletter-input" id="nlEmail">
+            <button type="submit" class="newsletter-btn">SUBSCRIBE</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-separator"></div>
+
+      <!-- Bottom Columns: Links -->
+      <div class="footer-links-row">
+        <div class="footer-link-block" id="footer-contact">
+          <h5 class="links-heading">Contact Info</h5>
+          <address class="footer-contact">
+            <ul class="links-list footer-contact-list">
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Plot No 12, Road No 36, Jubilee Hills, Hyderabad, Telangana 500033</span></li>
+              <li>
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <div>
+                  <a href="tel:+919470040004">+91 947 004 0004</a><br>
+                  <a href="tel:+918886522260">+91 888 652 2260</a>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <div>
+                  <a href="mailto:support@elitenonveg.com">support@elitenonveg.com</a><br>
+                  <a href="mailto:orders@elitenonveg.com">orders@elitenonveg.com</a>
+                </div>
+              </li>
+            </ul>
+          </address>
+        </div>
+
+        <div class="footer-link-block">
+          <h5 class="links-heading">Our Links</h5>
+          <ul class="links-list">
+            <li><a href="/#hero">Home</a></li>
+            <li><a href="/#categories">Explore Categories</a></li>
+            <li><a href="/#today-menu">Today's Menu</a></li>
+            <li><a href="/#best-selling">Best Deals</a></li>
+            <li><a href="/#about">About Elite Nonveg</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-link-block">
+          <h5 class="links-heading">Our Services</h5>
+          <ul class="links-list">
+            <li><a href="/#services">Fresh Meat &amp; Seafood</a></li>
+            <li><a href="/#ready-to-cook-pickles">Ready-to-Cook &amp; Pickles</a></li>
+            <li><a href="/#how-to-order">How to Order</a></li>
+            <li><a href="/#delivery-coverage">Check Delivery Coverage</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-link-block">
+          <h5 class="links-heading">Help Center</h5>
+          <ul class="links-list">
+            <li><a href="javascript:void(0)" onclick="openFaqModal()">FAQ & Support</a></li>
+            <li><a href="javascript:void(0)" onclick="openPrivacyModal()">Privacy Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="openTermsModal()">Terms & Conditions</a></li>
+            <li><a href="javascript:void(0)" onclick="openLocationModal()">Delivery Locations</a></li>
+            <li><a href="javascript:void(0)" onclick="openPartnerModal()">Delivery Careers</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom-bar">
+        <span>© 2026 Elite Non-Veg. All rights reserved. Crafted with culinary passion.</span>
+        <div class="footer-socials">
+          <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========================================================
+       LOCATION PICKER MODAL (Hyderabad Hubs)
+       ======================================================== -->
+  <div class="modal-backdrop" id="locationModal">
+    <div class="modal-box modal-sm-box">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-location-dot"></i> Select Hyderabad Locality</h3>
+        <button class="modal-close-btn" onclick="closeModal('locationModal')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <form class="location-pin-form" onsubmit="event.preventDefault(); validateDeliveryPincode('location')">
+          <div class="location-pin-field">
+            <label for="locationPincode">Check your Hyderabad PIN code</label>
+            <div class="location-pin-input">
+              <input id="locationPincode" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="6" placeholder="6-digit PIN code">
+              <button type="submit" class="btn-red">Check</button>
+            </div>
+            <p id="locationPincodeStatus" class="header-pincode-status location-pin-status" role="status"></p>
+          </div>
+          <img src="/assets/images/delivery-location-pin.png" alt="" width="482" height="232" decoding="async" loading="lazy">
+        </form>
+        <p class="modal-sub">Or choose your locality below.</p>
+        <div class="locality-list">
+          <div class="locality-item active" onclick="selectLocality('Banjara Hills', '20-25 mins')">
+            <div>
+              <strong>Banjara Hills</strong>
+              <span>Road No. 1 - 14, Masab Tank</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Jubilee Hills', '20-30 mins')">
+            <div>
+              <strong>Jubilee Hills</strong>
+              <span>Road No. 36, 45, Film Nagar</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Madhapur / Hitec City', '25-35 mins')">
+            <div>
+              <strong>Madhapur / Hitec City</strong>
+              <span>Ayyappa Society, Cyber Towers, Durgam Cheruvu</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Gachibowli', '30-40 mins')">
+            <div>
+              <strong>Gachibowli</strong>
+              <span>Financial District, Nanakramguda, Telecom Nagar</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Kondapur & Kukatpally', '30-45 mins')">
+            <div>
+              <strong>Kondapur & Kukatpally</strong>
+              <span>KPHB Colony, Miyapur, Hafeezpet</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Charminar / Old City', '25-35 mins')">
+            <div>
+              <strong>Charminar / Old City</strong>
+              <span>Santosh Nagar, Bahadurpura, Falaknuma</span>
+            </div>
+          </div>
+          <div class="locality-item" onclick="selectLocality('Secunderabad', '30-45 mins')">
+            <div>
+              <strong>Secunderabad</strong>
+              <span>Begumpet, Marredpally, Bowenpally, Sainikpuri</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       DELIVERY PARTNER APPLICATION MODAL
+       ======================================================== -->
+  <div class="modal-backdrop" id="partnerModal">
+    <div class="modal-box modal-md-box">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-motorcycle"></i> Join Elite Delivery Partner Fleet</h3>
+        <button class="modal-close-btn" onclick="closeModal('partnerModal')"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="partner-earnings-banner">
+          <div>
+            <h4>Earn up to ₹35,000 / month</h4>
+            <p>Weekly payouts, fuel bonus, ₹5,000 joining bonus + free insulated thermal delivery bag!</p>
+          </div>
+        </div>
+        <form onsubmit="handlePartnerSubmit(event)">
+          <div class="form-grid-2">
+            <input type="text" class="modal-input" placeholder="Full Name *" required>
+            <input type="tel" class="modal-input" placeholder="Mobile Number *" required>
+          </div>
+          <div class="form-grid-2">
+            <select class="modal-input" required>
+              <option value="">Do you have a 2-Wheeler?</option>
+              <option value="yes">Yes, have Bike / Scooter</option>
+              <option value="electric">Yes, Electric Vehicle (EV)</option>
+              <option value="no">No vehicle</option>
+            </select>
+            <input type="text" class="modal-input" placeholder="Driving License Number *" required>
+          </div>
+          <select class="modal-input" required>
+            <option value="">Preferred Hyderabad Work Zone</option>
+            <option value="jubilee">Jubilee Hills / Banjara Hills</option>
+            <option value="madhapur">Madhapur / Gachibowli</option>
+            <option value="kukatpally">Kukatpally / Miyapur</option>
+            <option value="secunderabad">Secunderabad / Begumpet</option>
+          </select>
+          <button type="submit" class="btn btn-red w-100 mt-3">SUBMIT APPLICATION</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       TOAST NOTIFICATION CONTAINER
+       ======================================================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript -->
+  
+  

@@ -1,0 +1,20 @@
+{
+  "name": "elite-rider-android",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Android app around the rider website, with GPS that keeps running while the screen is locked",
+  "scripts": {
+    "sync": "cap sync android",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@types/node": "^22.13.1",
+    "typescript": "^5.7.3"
+  }
+}

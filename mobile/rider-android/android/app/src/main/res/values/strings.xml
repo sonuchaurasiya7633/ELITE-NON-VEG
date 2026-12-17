@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elite Rider</string>
+    <string name="title_activity_main">Elite Rider</string>
+    <string name="package_name">com.elitenonveg.rider</string>
+    <string name="custom_url_scheme">com.elitenonveg.rider</string>
+    <string name="location_channel">Location while working</string>
+    <string name="location_on_trip">Delivery in progress</string>
+    <string name="location_on_trip_detail">The customer and the hub can see where you are.</string>
+    <string name="location_waiting">You are Online</string>
+    <string name="location_waiting_detail">The hub can see where you are. Go Offline to stop.</string>
+    <string name="location_why_title">Your location while you work</string>
+    <string name="location_why">Elite Rider collects your location to show it to the hub and to the customer you are driving to, even when the app is closed or not in use. It does this only while you are Online or have a delivery, with a notification that is always visible. It stops when you go Offline or sign out.</string>
+    <string name="location_why_yes">Continue</string>
+    <string name="location_why_no">Not now</string>
+    <string name="alert_channel">New orders</string>
+</resources>
